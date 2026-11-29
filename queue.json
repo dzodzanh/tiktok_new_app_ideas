@@ -7405,11 +7405,11 @@
       "slides": [
         "media/2026-12-01/stombers/ua-video/A/01.jpg?v=2e42c00d"
       ],
-      "video": "media/2026-12-01/stombers/ua-video/A/video.mp4?v=c7fd7788",
+      "video": "media/2026-12-01/stombers/ua-video/A/video.mp4?v=154b0cdd",
       "videos": [
         {
-          "label": "Source UGC new-10 (10-13s) https://www.pinterest.com/pin/402790760442717468/",
-          "src": "media/2026-12-01/stombers/ua-video/A/ugc.mp4?v=c258e533"
+          "label": "Source UGC desk-c (9-12s) https://www.pinterest.com/ideas/foldable-treadmill-in-living-room/908855065880/ (video https://v1.pinimg.com/videos/iht/expMp4/8d/3d/d0/8d3dd0fbe3bb5135d65182a3241f99df_720w.mp4)",
+          "src": "media/2026-12-01/stombers/ua-video/A/ugc.mp4?v=9685528a"
         },
         {
           "label": "Demo app: road · theme xmas · Hạng 2/6 · 280 bước để vượt (hôm nay 25,200, hạng 2/6, 280 bước), nhân vật nữ da sáng, 16.4s",
@@ -7445,11 +7445,11 @@
       "slides": [
         "media/2026-12-01/stombers/ua-video/B/01.jpg?v=497b4b02"
       ],
-      "video": "media/2026-12-01/stombers/ua-video/B/video.mp4?v=79e7c595",
+      "video": "media/2026-12-01/stombers/ua-video/B/video.mp4?v=40cfe2ba",
       "videos": [
         {
-          "label": "Source UGC new-13 (30-33s) https://www.pinterest.com/pin/4591138446689822720/",
-          "src": "media/2026-12-01/stombers/ua-video/B/ugc.mp4?v=f13f7f65"
+          "label": "Source UGC desk-a (10-13s) https://www.pinterest.com/ideas/folding-treadmill-under-desk/900334997552/ (video https://v1.pinimg.com/videos/iht/expMp4/11/86/dc/1186dc9dac243337aa365d1bcd8aa493_720w.mp4)",
+          "src": "media/2026-12-01/stombers/ua-video/B/ugc.mp4?v=39354777"
         },
         {
           "label": "Demo app: road · theme prehistoric · Hạng 3/7 · 520 bước để vượt (hôm nay 22,820, hạng 3/7, 520 bước), nhân vật nữ da sáng, 16.4s",
@@ -8472,11 +8472,11 @@
       "slides": [
         "media/2026-12-03/stombers/ua-video/B/01.jpg?v=fa94ea94"
       ],
-      "video": "media/2026-12-03/stombers/ua-video/B/video.mp4?v=a7e0bb54",
+      "video": "media/2026-12-03/stombers/ua-video/B/video.mp4?v=52bfaefd",
       "videos": [
         {
-          "label": "Source UGC desk-b (3.2-6.2s) https://www.pinterest.com/ideas/cute-standing-desk-setup/909356640848/ (video https://v1.pinimg.com/videos/iht/expMp4/c3/df/24/c3df244429a418f261d59902ddc3a936_720w.mp4)",
-          "src": "media/2026-12-03/stombers/ua-video/B/ugc.mp4?v=f4d524d0"
+          "label": "Source UGC desk-c (22-25s) https://www.pinterest.com/ideas/foldable-treadmill-in-living-room/908855065880/ (video https://v1.pinimg.com/videos/iht/expMp4/8d/3d/d0/8d3dd0fbe3bb5135d65182a3241f99df_720w.mp4)",
+          "src": "media/2026-12-03/stombers/ua-video/B/ugc.mp4?v=ce6fe6ba"
         },
         {
           "label": "Demo app: road · theme zombie · Hạng 1/15 · 24,060 bước hôm nay (hôm nay 24,060, hạng 1/15, 520 bước), nhân vật nữ da sáng, 16.4s",
@@ -10149,5 +10149,5 @@
       ]
     }
   ],
-  "generated": "2026-11-29T23:06:40"
+  "generated": "2026-11-29T23:20:18"
 }
