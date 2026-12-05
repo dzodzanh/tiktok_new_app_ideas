@@ -11171,6 +11171,46 @@
       "missing": []
     },
     {
+      "key": "2026-12-08__stombers__ua-video__B",
+      "date": "2026-12-08",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-2",
+      "accounts": [
+        "B"
+      ],
+      "title": "me refreshing our step race every 5 minutes to see if anyone passed me 💀",
+      "caption": "it's getting personal #steps #walking #stepchallenge #competition #fyp",
+      "music": "S4 · Gangnam Style - Vértice Noticias",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7703064212976766222",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/stombers/ua-video/B/01.jpg?v=378fdabb"
+      ],
+      "video": "media/2026-12-08/stombers/ua-video/B/video.mp4?v=e8de4d67",
+      "videos": [
+        {
+          "label": "Source UGC new-18 (1-4s) https://www.pinterest.com/pin/16044142414805438/",
+          "src": "media/2026-12-08/stombers/ua-video/B/ugc.mp4?v=64911078"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Đua live · hạng 2/6, cách 40 bước (hôm nay 16,540, hạng 2/6, 40 bước), 16.4s",
+          "src": "media/2026-12-08/stombers/ua-video/B/demo.mp4?v=a89f36e9"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "me refreshing our step race every 5 minutes to see if anyone passed me 💀"
+        }
+      ],
+      "plan_req": "T3 · 8/12 · video · Live race\nHook: me refreshing our step race every 5 minutes to see if anyone passed me 💀\nCaption: it's getting personal #steps #walking #stepchallenge #competition #fyp\nSố trên màn đua: Đua live · hạng 2/6, cách 40 bước\nSound: S4 · Gangnam Style - Vértice Noticias\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
       "key": "2026-12-08__stombers__ua-video__C",
       "date": "2026-12-08",
       "app": "stombers",
@@ -11211,6 +11251,46 @@
       "missing": []
     },
     {
+      "key": "2026-12-09__stombers__ua-video__A",
+      "date": "2026-12-09",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-3",
+      "accounts": [
+        "A"
+      ],
+      "title": "when you fall behind in the group chat step competition and the app starts roasting you 💀",
+      "caption": "the app has no mercy #steps #walking #stepchallenge #fyp",
+      "music": "S2 · Heaven and Hell / Can-Can (MACHO music)",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7664729714321313038",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-09/stombers/ua-video/A/01.jpg?v=b875e8f0"
+      ],
+      "video": "media/2026-12-09/stombers/ua-video/A/video.mp4?v=dc59087c",
+      "videos": [
+        {
+          "label": "Source UGC new-16 (0-3s) https://www.pinterest.com/pin/1029776271052565899/",
+          "src": "media/2026-12-09/stombers/ua-video/A/ugc.mp4?v=5ac52795"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 5/6 · bị roast (hôm nay 25,460, hạng 5/6, 1,420 bước), 16.4s",
+          "src": "media/2026-12-09/stombers/ua-video/A/demo.mp4?v=5acb8f76"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "when you fall behind in the group chat step competition and the app starts roasting you 💀"
+        }
+      ],
+      "plan_req": "T4 · 9/12 · video · Roast\nHook: when you fall behind in the group chat step competition and the app starts roasting you 💀\nCaption: the app has no mercy #steps #walking #stepchallenge #fyp\nSố trên màn đua: Hạng 5/6 · bị roast\nSound: S2 · Heaven and Hell / Can-Can (MACHO music)\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
       "key": "2026-12-09__stombers__ua-video__B",
       "date": "2026-12-09",
       "app": "stombers",
@@ -11248,6 +11328,46 @@
         }
       ],
       "plan_req": "T4 · 9/12 · video · 30k steps trend\nHook: me after seeing that girls 30 days of 30k steps a day results\nCaption: day 1 of 30 #steps #walking #stepchallenge #30ksteps #fyp\nSố trên màn đua: Hạng 1/6 · 31,050 bước hôm nay\nSound: S4 · Gangnam Style - Vértice Noticias\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-09__stombers__ua-video__C",
+      "date": "2026-12-09",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-3",
+      "accounts": [
+        "C"
+      ],
+      "title": "POV you and your bff are 50 steps apart in the step race and neither of you is going to sleep tonight",
+      "caption": "it's 11pm and we're both still walking #steps #walking #stepchallenge #bestfriend #fyp",
+      "music": "S2 · Heaven and Hell / Can-Can (MACHO music)",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7664729714321313038",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-09/stombers/ua-video/C/01.jpg?v=483443b2"
+      ],
+      "video": "media/2026-12-09/stombers/ua-video/C/video.mp4?v=83771b7f",
+      "videos": [
+        {
+          "label": "Source UGC new-20 (1-4s) https://www.pinterest.com/pin/1030902171267127087/",
+          "src": "media/2026-12-09/stombers/ua-video/C/ugc.mp4?v=c4f0222f"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Đua live · cách 50 bước (hôm nay 23,820, hạng 2/6, 50 bước), 16.4s",
+          "src": "media/2026-12-09/stombers/ua-video/C/demo.mp4?v=a9efa35f"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "POV you and your bff are 50 steps apart in the step race and neither of you is going to sleep tonight"
+        }
+      ],
+      "plan_req": "T4 · 9/12 · video · Live race\nHook: POV you and your bff are 50 steps apart in the step race and neither of you is going to sleep tonight\nCaption: it's 11pm and we're both still walking #steps #walking #stepchallenge #bestfriend #fyp\nSố trên màn đua: Đua live · cách 50 bước\nSound: S2 · Heaven and Hell / Can-Can (MACHO music)\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
       "missing": []
     },
     {
@@ -11371,6 +11491,46 @@
       "missing": []
     },
     {
+      "key": "2026-12-11__stombers__ua-video__A",
+      "date": "2026-12-11",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-5",
+      "accounts": [
+        "A"
+      ],
+      "title": "me watching my bff pass me live in our step race at 11pm 😭",
+      "caption": "not on my watch #steps #walking #stepchallenge #bestfriend #fyp",
+      "music": "S1 · original sound - TuDía13",
+      "music_url": "https://www.tiktok.com/music/sonido-original-7432480343592438534",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/stombers/ua-video/A/01.jpg?v=bada242f"
+      ],
+      "video": "media/2026-12-11/stombers/ua-video/A/video.mp4?v=01195ed1",
+      "videos": [
+        {
+          "label": "Source UGC new-17 (1-4s) https://www.pinterest.com/pin/154318724724356765/",
+          "src": "media/2026-12-11/stombers/ua-video/A/ugc.mp4?v=4c8a2952"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Đua live · bạn thân vượt 120 bước (hôm nay 19,150, hạng 2/6, 120 bước), 16.4s",
+          "src": "media/2026-12-11/stombers/ua-video/A/demo.mp4?v=69300fe9"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "me watching my bff pass me live in our step race at 11pm 😭"
+        }
+      ],
+      "plan_req": "T6 · 11/12 · video · Live race\nHook: me watching my bff pass me live in our step race at 11pm 😭\nCaption: not on my watch #steps #walking #stepchallenge #bestfriend #fyp\nSố trên màn đua: Đua live · bạn thân vượt 120 bước\nSound: S1 · original sound - TuDía13\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
       "key": "2026-12-11__stombers__ua-video__B",
       "date": "2026-12-11",
       "app": "stombers",
@@ -11411,6 +11571,46 @@
       "missing": []
     },
     {
+      "key": "2026-12-11__stombers__ua-video__C",
+      "date": "2026-12-11",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-5",
+      "accounts": [
+        "C"
+      ],
+      "title": "I fell behind in our step competition and the app started roasting me 😭",
+      "caption": "it's not wrong though #steps #walking #stepchallenge #fyp",
+      "music": "S4 · Gangnam Style - Vértice Noticias",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7703064212976766222",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/stombers/ua-video/C/01.jpg?v=f374c05a"
+      ],
+      "video": "media/2026-12-11/stombers/ua-video/C/video.mp4?v=be39a70c",
+      "videos": [
+        {
+          "label": "Source UGC new-21 (3-6s) https://www.pinterest.com/pin/577305246008863766/",
+          "src": "media/2026-12-11/stombers/ua-video/C/ugc.mp4?v=886a8af1"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 4/6 · bị roast (hôm nay 22,190, hạng 4/6, 1,180 bước), 16.4s",
+          "src": "media/2026-12-11/stombers/ua-video/C/demo.mp4?v=db5b83a4"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "I fell behind in our step competition and the app started roasting me 😭"
+        }
+      ],
+      "plan_req": "T6 · 11/12 · video · Roast\nHook: I fell behind in our step competition and the app started roasting me 😭\nCaption: it's not wrong though #steps #walking #stepchallenge #fyp\nSố trên màn đua: Hạng 4/6 · bị roast\nSound: S4 · Gangnam Style - Vértice Noticias\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
       "key": "2026-12-12__stombers__ua-video__A",
       "date": "2026-12-12",
       "app": "stombers",
@@ -11448,6 +11648,46 @@
         }
       ],
       "plan_req": "T7 · 12/12 · video · Nghiện đi bộ\nHook: I cannot stop walking bc of this\nCaption: we're taking this way too seriously #steps #walking #stepchallenge #competition #fyp\nSố trên màn đua: Hạng 1/6 · 22,760 bước hôm nay\nSound: S9 · Can Can - Hollywood Film Music Orchestra\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-12__stombers__ua-video__B",
+      "date": "2026-12-12",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-6",
+      "accounts": [
+        "B"
+      ],
+      "title": "the app roasting me in front of the whole group chat bc I'm 2,000 steps behind 💀",
+      "caption": "I'll never recover from this #steps #walking #stepchallenge #fyp",
+      "music": "S7 · original sound - Boiler Room",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7619360858363235597",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/stombers/ua-video/B/01.jpg?v=fba3b643"
+      ],
+      "video": "media/2026-12-12/stombers/ua-video/B/video.mp4?v=fb6a0db1",
+      "videos": [
+        {
+          "label": "Source UGC new-19 (1-4s) https://www.pinterest.com/pin/661044051547398240/",
+          "src": "media/2026-12-12/stombers/ua-video/B/ugc.mp4?v=24028326"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 6/6 · bị roast (hôm nay 20,000, hạng 6/6, 1,960 bước), 16.4s",
+          "src": "media/2026-12-12/stombers/ua-video/B/demo.mp4?v=09f7fc03"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "the app roasting me in front of the whole group chat bc I'm 2,000 steps behind 💀"
+        }
+      ],
+      "plan_req": "T7 · 12/12 · video · Roast\nHook: the app roasting me in front of the whole group chat bc I'm 2,000 steps behind 💀\nCaption: I'll never recover from this #steps #walking #stepchallenge #fyp\nSố trên màn đua: Hạng 6/6 · bị roast\nSound: S7 · original sound - Boiler Room\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
       "missing": []
     },
     {
@@ -11636,5 +11876,5 @@
       ]
     }
   ],
-  "generated": "2026-12-05T13:46:27"
+  "generated": "2026-12-05T15:31:55"
 }
