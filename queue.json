@@ -11009,24 +11009,609 @@
       ],
       "plan_req": "CN · 6/12 · video · Câu hỏi / nghiện đi bộ\nHook: \"How do you not get bored going on so many walks?\"\nCaption: it's lowkey the best motivation #steps #walking #stepchallenge #walkingtok #fyp\nSố trên màn đua: Hạng 1/6 · 20,940 bước hôm nay\nSound: S6 · Pump It - The Black Eyed Peas",
       "missing": []
+    },
+    {
+      "key": "2026-12-07__stombers__ua-video__A",
+      "date": "2026-12-07",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-1",
+      "accounts": [
+        "A"
+      ],
+      "title": "me after seeing that girls 30 days of 30k steps a day results",
+      "caption": "i need to lock in #steps #walking #stepchallenge #30ksteps #fyp",
+      "music": "S4 · Gangnam Style - Vértice Noticias",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7703064212976766222",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/stombers/ua-video/A/01.jpg?v=051e188a"
+      ],
+      "video": "media/2026-12-07/stombers/ua-video/A/video.mp4?v=be398b90",
+      "videos": [
+        {
+          "label": "Source UGC new-01 (0-3s) https://www.pinterest.com/pin/1006695322989069094/",
+          "src": "media/2026-12-07/stombers/ua-video/A/ugc.mp4?v=8eb1d98f"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Hạng 1/5 · 30,240 bước hôm nay (hôm nay 30,240, hạng 1/5, 380 bước), 16.4s",
+          "src": "media/2026-12-07/stombers/ua-video/A/demo.mp4?v=dc049487"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "me after seeing that girls 30 days of 30k steps a day results"
+        }
+      ],
+      "plan_req": "T2 · 7/12 · video · 30k steps trend\nHook: me after seeing that girls 30 days of 30k steps a day results\nCaption: i need to lock in #steps #walking #stepchallenge #30ksteps #fyp\nSố trên màn đua: Hạng 1/5 · 30,240 bước hôm nay\nSound: S4 · Gangnam Style - Vértice Noticias\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-07__stombers__ua-video__B",
+      "date": "2026-12-07",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-1",
+      "accounts": [
+        "B"
+      ],
+      "title": "\"How do you not get bored going on so many walks?\"",
+      "caption": "the step competition said no rest days #steps #walking #stepchallenge #walkingtok #fyp",
+      "music": "S7 · original sound - Boiler Room",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7619360858363235597",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/stombers/ua-video/B/01.jpg?v=ead7f34d"
+      ],
+      "video": "media/2026-12-07/stombers/ua-video/B/video.mp4?v=326e795f",
+      "videos": [
+        {
+          "label": "Source UGC new-06 (9-12s) https://www.pinterest.com/pin/4609997268472606720/",
+          "src": "media/2026-12-07/stombers/ua-video/B/ugc.mp4?v=eae3ce81"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 1/6 · 21,540 bước hôm nay (hôm nay 21,540, hạng 1/6, 450 bước), 16.4s",
+          "src": "media/2026-12-07/stombers/ua-video/B/demo.mp4?v=14f5d60d"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "\"How do you not get bored going on so many walks?\""
+        }
+      ],
+      "plan_req": "T2 · 7/12 · video · Câu hỏi / nghiện đi bộ\nHook: \"How do you not get bored going on so many walks?\"\nCaption: the step competition said no rest days #steps #walking #stepchallenge #walkingtok #fyp\nSố trên màn đua: Hạng 1/6 · 21,540 bước hôm nay\nSound: S7 · original sound - Boiler Room\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-07__stombers__ua-video__C",
+      "date": "2026-12-07",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-1",
+      "accounts": [
+        "C"
+      ],
+      "title": "pov you and your friends get on a step competition to see who gets the most steps",
+      "caption": "my motivation to get so many steps #steps #walking #stepchallenge #friends #fyp",
+      "music": "S6 · Pump It - The Black Eyed Peas",
+      "music_url": "https://www.tiktok.com/@anaswalks3/video/7639913402143395102",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/stombers/ua-video/C/01.jpg?v=dbb937ef"
+      ],
+      "video": "media/2026-12-07/stombers/ua-video/C/video.mp4?v=2a629ed6",
+      "videos": [
+        {
+          "label": "Source UGC new-11 (0-3s) https://www.pinterest.com/pin/955748352191687870/",
+          "src": "media/2026-12-07/stombers/ua-video/C/ugc.mp4?v=52779976"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 4/6 · 610 bước để vượt (hôm nay 21,620, hạng 4/6, 610 bước), 16.4s",
+          "src": "media/2026-12-07/stombers/ua-video/C/demo.mp4?v=7c3535e3"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "pov you and your friends get on a step competition to see who gets the most steps"
+        }
+      ],
+      "plan_req": "T2 · 7/12 · video · Đua với bạn bè\nHook: pov you and your friends get on a step competition to see who gets the most steps\nCaption: my motivation to get so many steps #steps #walking #stepchallenge #friends #fyp\nSố trên màn đua: Hạng 4/6 · 610 bước để vượt\nSound: S6 · Pump It - The Black Eyed Peas\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-08__stombers__ua-video__A",
+      "date": "2026-12-08",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-2",
+      "accounts": [
+        "A"
+      ],
+      "title": "when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰",
+      "caption": "that Christmas money would be nice ngl #steps #walking #stepchallenge #christmas #fyp",
+      "music": "S1 · original sound - TuDía13",
+      "music_url": "https://www.tiktok.com/music/sonido-original-7432480343592438534",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/stombers/ua-video/A/01.jpg?v=57c3b843"
+      ],
+      "video": "media/2026-12-08/stombers/ua-video/A/video.mp4?v=5ffbbdbb",
+      "videos": [
+        {
+          "label": "Source UGC new-02 (0-3s) https://www.pinterest.com/pin/191754896630447297/",
+          "src": "media/2026-12-08/stombers/ua-video/A/ugc.mp4?v=86e8742b"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 2/7 · 410 bước để vượt (hôm nay 24,070, hạng 2/7, 410 bước), 16.4s",
+          "src": "media/2026-12-08/stombers/ua-video/A/demo.mp4?v=ac1b6718"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰"
+        }
+      ],
+      "plan_req": "T3 · 8/12 · video · Group chat $100 + Christmas\nHook: when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰\nCaption: that Christmas money would be nice ngl #steps #walking #stepchallenge #christmas #fyp\nSố trên màn đua: Hạng 2/7 · 410 bước để vượt\nSound: S1 · original sound - TuDía13\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-08__stombers__ua-video__C",
+      "date": "2026-12-08",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-2",
+      "accounts": [
+        "C"
+      ],
+      "title": "I cannot stop walking bc of this",
+      "caption": "I've never walked so much in my life #steps #walking #stepchallenge #fyp",
+      "music": "S9 · Can Can - Hollywood Film Music Orchestra",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7714223680494112014",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/stombers/ua-video/C/01.jpg?v=330dd4e6"
+      ],
+      "video": "media/2026-12-08/stombers/ua-video/C/video.mp4?v=f0404964",
+      "videos": [
+        {
+          "label": "Source UGC new-12 (4-7s) https://www.pinterest.com/pin/994310423976385226/",
+          "src": "media/2026-12-08/stombers/ua-video/C/ugc.mp4?v=7a6b20ab"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 1/6 · 23,120 bước hôm nay (hôm nay 23,120, hạng 1/6, 610 bước), 16.4s",
+          "src": "media/2026-12-08/stombers/ua-video/C/demo.mp4?v=59258846"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "I cannot stop walking bc of this"
+        }
+      ],
+      "plan_req": "T3 · 8/12 · video · Nghiện đi bộ\nHook: I cannot stop walking bc of this\nCaption: I've never walked so much in my life #steps #walking #stepchallenge #fyp\nSố trên màn đua: Hạng 1/6 · 23,120 bước hôm nay\nSound: S9 · Can Can - Hollywood Film Music Orchestra\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-09__stombers__ua-video__B",
+      "date": "2026-12-09",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-3",
+      "accounts": [
+        "B"
+      ],
+      "title": "me after seeing that girls 30 days of 30k steps a day results",
+      "caption": "day 1 of 30 #steps #walking #stepchallenge #30ksteps #fyp",
+      "music": "S4 · Gangnam Style - Vértice Noticias",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7703064212976766222",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-09/stombers/ua-video/B/01.jpg?v=f9ab5ec2"
+      ],
+      "video": "media/2026-12-09/stombers/ua-video/B/video.mp4?v=dd4ca3bb",
+      "videos": [
+        {
+          "label": "Source UGC new-07 (2-5s) https://www.pinterest.com/pin/1115415032699435444/",
+          "src": "media/2026-12-09/stombers/ua-video/B/ugc.mp4?v=a47b24d2"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 1/6 · 31,050 bước hôm nay (hôm nay 31,050, hạng 1/6, 320 bước), 16.4s",
+          "src": "media/2026-12-09/stombers/ua-video/B/demo.mp4?v=32d9467b"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "me after seeing that girls 30 days of 30k steps a day results"
+        }
+      ],
+      "plan_req": "T4 · 9/12 · video · 30k steps trend\nHook: me after seeing that girls 30 days of 30k steps a day results\nCaption: day 1 of 30 #steps #walking #stepchallenge #30ksteps #fyp\nSố trên màn đua: Hạng 1/6 · 31,050 bước hôm nay\nSound: S4 · Gangnam Style - Vértice Noticias\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-10__stombers__ua-video__A",
+      "date": "2026-12-10",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-4",
+      "accounts": [
+        "A"
+      ],
+      "title": "POV you and your bff started a step competition to see who gets the most steps",
+      "caption": "honestly my favorite motivation to get my steps in #steps #walking #stepchallenge #bestfriend #fyp",
+      "music": "S3 · original sound - Deo M. Divinagracia",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7633664090220645646",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/stombers/ua-video/A/01.jpg?v=57998af1"
+      ],
+      "video": "media/2026-12-10/stombers/ua-video/A/video.mp4?v=2f23a80b",
+      "videos": [
+        {
+          "label": "Source UGC new-03 (1-4s) https://www.pinterest.com/pin/22166223162553596/",
+          "src": "media/2026-12-10/stombers/ua-video/A/ugc.mp4?v=2b4d5c35"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Hạng 2/2 · 420 bước để vượt (hôm nay 15,660, hạng 2/2, 420 bước), 16.4s",
+          "src": "media/2026-12-10/stombers/ua-video/A/demo.mp4?v=21345c48"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "POV you and your bff started a step competition to see who gets the most steps"
+        }
+      ],
+      "plan_req": "T5 · 10/12 · video · Đua với bạn thân\nHook: POV you and your bff started a step competition to see who gets the most steps\nCaption: honestly my favorite motivation to get my steps in #steps #walking #stepchallenge #bestfriend #fyp\nSố trên màn đua: Hạng 2/2 · 420 bước để vượt\nSound: S3 · original sound - Deo M. Divinagracia\nScene: Clip UGC quay chân đi bộ ngoài đường",
+      "missing": []
+    },
+    {
+      "key": "2026-12-10__stombers__ua-video__B",
+      "date": "2026-12-10",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-4",
+      "accounts": [
+        "B"
+      ],
+      "title": "pov you and your friends get on a step competition to see who gets the most steps",
+      "caption": "my motivation to get so many steps #steps #walking #stepchallenge #friends #fyp",
+      "music": "S6 · Pump It - The Black Eyed Peas",
+      "music_url": "https://www.tiktok.com/@anaswalks3/video/7639913402143395102",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/stombers/ua-video/B/01.jpg?v=74c17b9d"
+      ],
+      "video": "media/2026-12-10/stombers/ua-video/B/video.mp4?v=234f3b37",
+      "videos": [
+        {
+          "label": "Source UGC new-08 (1-4s) https://www.pinterest.com/pin/11681280275243696/",
+          "src": "media/2026-12-10/stombers/ua-video/B/ugc.mp4?v=7dd89b98"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 3/6 · 540 bước để vượt (hôm nay 17,780, hạng 3/6, 540 bước), 16.4s",
+          "src": "media/2026-12-10/stombers/ua-video/B/demo.mp4?v=721ade4e"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "pov you and your friends get on a step competition to see who gets the most steps"
+        }
+      ],
+      "plan_req": "T5 · 10/12 · video · Đua với bạn bè\nHook: pov you and your friends get on a step competition to see who gets the most steps\nCaption: my motivation to get so many steps #steps #walking #stepchallenge #friends #fyp\nSố trên màn đua: Hạng 3/6 · 540 bước để vượt\nSound: S6 · Pump It - The Black Eyed Peas\nScene: Clip UGC quay chân đi bộ ngoài đường",
+      "missing": []
+    },
+    {
+      "key": "2026-12-10__stombers__ua-video__C",
+      "date": "2026-12-10",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-4",
+      "accounts": [
+        "C"
+      ],
+      "title": "No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee",
+      "caption": "not buying coffee #steps #walking #stepchallenge #competition #fyp",
+      "music": "S5 · original sound - Fuseinatti",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7655045869561040141",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/stombers/ua-video/C/01.jpg?v=75fb4f41"
+      ],
+      "video": "media/2026-12-10/stombers/ua-video/C/video.mp4?v=0ba72574",
+      "videos": [
+        {
+          "label": "Source UGC new-13 (0-3s) https://www.pinterest.com/pin/401664860530941224/",
+          "src": "media/2026-12-10/stombers/ua-video/C/ugc.mp4?v=6c1061d7"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 2/5 · 330 bước để vượt (hôm nay 22,470, hạng 2/5, 330 bước), 16.4s",
+          "src": "media/2026-12-10/stombers/ua-video/C/demo.mp4?v=d11e5c0e"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee"
+        }
+      ],
+      "plan_req": "T5 · 10/12 · video · 5th walk + cược\nHook: No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee\nCaption: not buying coffee #steps #walking #stepchallenge #competition #fyp\nSố trên màn đua: Hạng 2/5 · 330 bước để vượt\nSound: S5 · original sound - Fuseinatti\nScene: Clip UGC quay chân đi bộ ngoài đường",
+      "missing": []
+    },
+    {
+      "key": "2026-12-11__stombers__ua-video__B",
+      "date": "2026-12-11",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-5",
+      "accounts": [
+        "B"
+      ],
+      "title": "No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee",
+      "caption": "the walks are never ending #steps #walking #stepchallenge #competition #fyp",
+      "music": "S5 · original sound - Fuseinatti",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7655045869561040141",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/stombers/ua-video/B/01.jpg?v=3dd9adcd"
+      ],
+      "video": "media/2026-12-11/stombers/ua-video/B/video.mp4?v=3ca3f09b",
+      "videos": [
+        {
+          "label": "Source UGC new-09 (0-3s) https://www.pinterest.com/pin/1079175129451312570/",
+          "src": "media/2026-12-11/stombers/ua-video/B/ugc.mp4?v=9988ae19"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Hạng 2/5 · 260 bước để vượt (hôm nay 15,630, hạng 2/5, 260 bước), 16.4s",
+          "src": "media/2026-12-11/stombers/ua-video/B/demo.mp4?v=116317b8"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee"
+        }
+      ],
+      "plan_req": "T6 · 11/12 · video · 5th walk + cược\nHook: No one: Me on my 5th walk of the day bc I'm in a step competition w my friends. Loser had to buy coffee\nCaption: the walks are never ending #steps #walking #stepchallenge #competition #fyp\nSố trên màn đua: Hạng 2/5 · 260 bước để vượt\nSound: S5 · original sound - Fuseinatti\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-12__stombers__ua-video__A",
+      "date": "2026-12-12",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-6",
+      "accounts": [
+        "A"
+      ],
+      "title": "I cannot stop walking bc of this",
+      "caption": "we're taking this way too seriously #steps #walking #stepchallenge #competition #fyp",
+      "music": "S9 · Can Can - Hollywood Film Music Orchestra",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7714223680494112014",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/stombers/ua-video/A/01.jpg?v=f1705139"
+      ],
+      "video": "media/2026-12-12/stombers/ua-video/A/video.mp4?v=195350ea",
+      "videos": [
+        {
+          "label": "Source UGC new-04 (1-4s) https://www.pinterest.com/pin/4590856997342812160/",
+          "src": "media/2026-12-12/stombers/ua-video/A/ugc.mp4?v=b4efaa24"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 1/6 · 22,760 bước hôm nay (hôm nay 22,760, hạng 1/6, 380 bước), 16.4s",
+          "src": "media/2026-12-12/stombers/ua-video/A/demo.mp4?v=9255f16c"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "I cannot stop walking bc of this"
+        }
+      ],
+      "plan_req": "T7 · 12/12 · video · Nghiện đi bộ\nHook: I cannot stop walking bc of this\nCaption: we're taking this way too seriously #steps #walking #stepchallenge #competition #fyp\nSố trên màn đua: Hạng 1/6 · 22,760 bước hôm nay\nSound: S9 · Can Can - Hollywood Film Music Orchestra\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-12__stombers__ua-video__C",
+      "date": "2026-12-12",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-6",
+      "accounts": [
+        "C"
+      ],
+      "title": "when the group chat thought it'd be a good idea to start a weekly competition on who gets the most steps where loser buys drinks on Friday but you've been walking for 4 hours now",
+      "caption": "I'm way too competitive for this #steps #walking #stepchallenge #fitnessmotivation #fyp",
+      "music": "S9 · Can Can - Hollywood Film Music Orchestra",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7714223680494112014",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/stombers/ua-video/C/01.jpg?v=3e7b314b"
+      ],
+      "video": "media/2026-12-12/stombers/ua-video/C/video.mp4?v=c87e9d2c",
+      "videos": [
+        {
+          "label": "Source UGC new-14 (0-3s) https://www.pinterest.com/pin/989032768149889096/",
+          "src": "media/2026-12-12/stombers/ua-video/C/ugc.mp4?v=7d2d4453"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Hạng 2/6 · 310 bước để vượt (hôm nay 19,650, hạng 2/6, 310 bước), 16.4s",
+          "src": "media/2026-12-12/stombers/ua-video/C/demo.mp4?v=52be77b3"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "when the group chat thought it'd be a good idea to start a weekly competition on who gets the most steps where loser buys drinks on Friday but you've been walking for 4 hours now"
+        }
+      ],
+      "plan_req": "T7 · 12/12 · video · Group chat + 4 hours (hook dài, đối chứng)\nHook: when the group chat thought it'd be a good idea to start a weekly competition on who gets the most steps where loser buys drinks on Friday but you've been walking for 4 hours now\nCaption: I'm way too competitive for this #steps #walking #stepchallenge #fitnessmotivation #fyp\nSố trên màn đua: Hạng 2/6 · 310 bước để vượt\nSound: S9 · Can Can - Hollywood Film Music Orchestra\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-13__stombers__ua-video__A",
+      "date": "2026-12-13",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "A",
+      "variant": "A-w50-7",
+      "accounts": [
+        "A"
+      ],
+      "title": "\"How do you not get bored going on so many walks?\"",
+      "caption": "it's lowkey the best motivation #steps #walking #stepchallenge #walkingtok #fyp",
+      "music": "S7 · original sound - Boiler Room",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7619360858363235597",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/stombers/ua-video/A/01.jpg?v=d2c78c03"
+      ],
+      "video": "media/2026-12-13/stombers/ua-video/A/video.mp4?v=2f34f3dc",
+      "videos": [
+        {
+          "label": "Source UGC new-05 (0-3s) https://www.pinterest.com/pin/685321268318554258/",
+          "src": "media/2026-12-13/stombers/ua-video/A/ugc.mp4?v=384f3b9f"
+        },
+        {
+          "label": "Demo app: road · theme prehistoric · Hạng 1/6 · 21,900 bước hôm nay (hôm nay 21,900, hạng 1/6, 380 bước), 16.4s",
+          "src": "media/2026-12-13/stombers/ua-video/A/demo.mp4?v=500d50df"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "\"How do you not get bored going on so many walks?\""
+        }
+      ],
+      "plan_req": "CN · 13/12 · video · Câu hỏi / nghiện đi bộ\nHook: \"How do you not get bored going on so many walks?\"\nCaption: it's lowkey the best motivation #steps #walking #stepchallenge #walkingtok #fyp\nSố trên màn đua: Hạng 1/6 · 21,900 bước hôm nay\nSound: S7 · original sound - Boiler Room\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-13__stombers__ua-video__B",
+      "date": "2026-12-13",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "B",
+      "variant": "B-w50-7",
+      "accounts": [
+        "B"
+      ],
+      "title": "POV you and your bff started a step competition to see who gets the most steps",
+      "caption": "honestly my favorite motivation to get my steps in #steps #walking #stepchallenge #bestfriend #fyp",
+      "music": "S3 · original sound - Deo M. Divinagracia",
+      "music_url": "https://www.tiktok.com/@jocelynwalking/video/7633664090220645646",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/stombers/ua-video/B/01.jpg?v=f41a80a0"
+      ],
+      "video": "media/2026-12-13/stombers/ua-video/B/video.mp4?v=1b1a4d1c",
+      "videos": [
+        {
+          "label": "Source UGC new-10 (0-3s) https://www.pinterest.com/pin/23292123064674722/",
+          "src": "media/2026-12-13/stombers/ua-video/B/ugc.mp4?v=bcc724d9"
+        },
+        {
+          "label": "Demo app: road · theme zombie · Hạng 2/2 · 210 bước để vượt (hôm nay 24,530, hạng 2/2, 210 bước), 16.4s",
+          "src": "media/2026-12-13/stombers/ua-video/B/demo.mp4?v=d5d6308d"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "POV you and your bff started a step competition to see who gets the most steps"
+        }
+      ],
+      "plan_req": "CN · 13/12 · video · Đua với bạn thân\nHook: POV you and your bff started a step competition to see who gets the most steps\nCaption: honestly my favorite motivation to get my steps in #steps #walking #stepchallenge #bestfriend #fyp\nSố trên màn đua: Hạng 2/2 · 210 bước để vượt\nSound: S3 · original sound - Deo M. Divinagracia\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
+    },
+    {
+      "key": "2026-12-13__stombers__ua-video__C",
+      "date": "2026-12-13",
+      "app": "stombers",
+      "app_name": "Stombers",
+      "format": "ua-video",
+      "number": "C",
+      "variant": "C-w50-7",
+      "accounts": [
+        "C"
+      ],
+      "title": "when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰",
+      "caption": "can you tell I need the money? #steps #walking #stepchallenge #christmas #fyp",
+      "music": "S1 · original sound - TuDía13",
+      "music_url": "https://www.tiktok.com/music/sonido-original-7432480343592438534",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/stombers/ua-video/C/01.jpg?v=dc89808c"
+      ],
+      "video": "media/2026-12-13/stombers/ua-video/C/video.mp4?v=7574fb5d",
+      "videos": [
+        {
+          "label": "Source UGC new-15 (4-7s) https://www.pinterest.com/pin/1032520652089862043/",
+          "src": "media/2026-12-13/stombers/ua-video/C/ugc.mp4?v=aa6e575a"
+        },
+        {
+          "label": "Demo app: road · theme xmas · Hạng 1/7 · 26,110 bước hôm nay (hôm nay 26,110, hạng 1/7, 680 bước), 16.4s",
+          "src": "media/2026-12-13/stombers/ua-video/C/demo.mp4?v=b20f2c16"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–19.4s",
+          "text": "when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰"
+        }
+      ],
+      "plan_req": "CN · 13/12 · video · Group chat $100 + Christmas\nHook: when everyone in the group chat put in $100 and whoever gets the most steps by Christmas WINS IT ALL 💰💰💰\nCaption: can you tell I need the money? #steps #walking #stepchallenge #christmas #fyp\nSố trên màn đua: Hạng 1/7 · 26,110 bước hôm nay\nSound: S1 · original sound - TuDía13\nScene: Clip UGC quay chân đi bộ trên máy chạy bộ",
+      "missing": []
     }
   ],
   "registry": [
-    {
-      "app": "no-contact",
-      "app_name": "Better off",
-      "accounts": [
-        "Natalie",
-        "Bette",
-        "Mira",
-        "Ava",
-        "Peyton",
-        "Luna",
-        "Chloe",
-        "Emma",
-        "Lily"
-      ]
-    },
     {
       "app": "readista",
       "app_name": "Readista",
@@ -11051,5 +11636,5 @@
       ]
     }
   ],
-  "generated": "2026-11-30T22:10:50"
+  "generated": "2026-12-05T13:46:27"
 }
