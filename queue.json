@@ -5992,11 +5992,11 @@
       "slides": [
         "media/2026-12-09/stombers/ua-video/B/01.jpg?v=9f899c5c"
       ],
-      "video": "media/2026-12-09/stombers/ua-video/B/video.mp4?v=66204aa9",
+      "video": "media/2026-12-09/stombers/ua-video/B/video.mp4?v=4e03225a",
       "videos": [
         {
-          "label": "Source UGC desk-b (4-7s) see w49-desk-2026-11-29/index.md or pull.json",
-          "src": "media/2026-12-09/stombers/ua-video/B/ugc.mp4?v=bbdd7c29"
+          "label": "Source UGC desk-b (6.25-8.4s, đoạn đang đi + gõ máy; Lee 06.12) see w49-desk-2026-11-29/index.md or pull.json",
+          "src": "media/2026-12-09/stombers/ua-video/B/ugc.mp4?v=5a16923f"
         },
         {
           "label": "Demo app: road · theme xmas · Hạng 1/6 · 31,050 bước hôm nay (hôm nay 31,050, hạng 1/6, 320 bước), 16.4s",
@@ -7882,5 +7882,5 @@
       ]
     }
   ],
-  "generated": "2026-12-06T13:20:24"
+  "generated": "2026-12-06T15:32:17"
 }
