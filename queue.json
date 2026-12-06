@@ -11763,11 +11763,11 @@
       "slides": [
         "media/2026-12-08/no-contact/VA2/ava/01.jpg?v=7ca9c8c8"
       ],
-      "video": "media/2026-12-08/no-contact/VA2/ava/video.mp4?v=03dc86a8",
+      "video": "media/2026-12-08/no-contact/VA2/ava/video.mp4?v=691f3d68",
       "videos": [
         {
-          "label": "Clip UGC 0–3s (TRỐNG: clip UGC thờ ơ — Mint đang quay)",
-          "src": "media/2026-12-08/no-contact/VA2/ava/ugc.mp4?v=e702182c"
+          "label": "Clip UGC 0–3s (thờ ơ, clip tuần trước)",
+          "src": "media/2026-12-08/no-contact/VA2/ava/ugc.mp4?v=df464799"
         },
         {
           "label": "Demo app (5s)",
@@ -11786,9 +11786,7 @@
         }
       ],
       "plan_req": "T3 8/12 · VA2 \"december theory\" (video 8 giây)\n\nRef: [teesha \"october theory\" 283K](https://www.tiktok.com/@healingwithteesha/video/7697648929554402582) · Sound: [original sound](https://www.tiktok.com/music/original-sound-7482455072370641686)\n\nCaption: @Better off app #decembertheory #nocontact #exback\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–3 | \"december theory\" you either fall for someone new or your ex comes back around. | Clip UGC thờ ơ, không voice |\n| 3–4 |  | Bấm mở app Better off |\n| 4–8 | so what will it be? | Màn Home đồng hồ cát 40 DAYS |",
-      "missing": [
-        "0–3s: clip UGC thờ ơ — Mint đang quay"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-08__stombers__ua-video__A",
@@ -14183,5 +14181,5 @@
       ]
     }
   ],
-  "generated": "2026-12-06T11:20:30"
+  "generated": "2026-12-06T11:32:12"
 }
