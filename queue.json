@@ -5185,16 +5185,21 @@
       "caption": "reading but make it a train ride 🚂 #booktok #readingapp #readista #readingexpress",
       "music": "dùng lại sound của post ref (holmes.readista 21/11 bản \"night train\": 288 view; readista.builder 20/11: 300 view, ER 7,7%; cả 2 trùng ngày tăng)",
       "music_url": "",
-      "is_aigc": false,
-      "slides": [],
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-07/readista/ugc-react/hdhfhggg8/01.jpg?v=57d3ecfa"
+      ],
       "video": "",
-      "videos": [],
+      "videos": [
+        {
+          "label": "Clip UGC 0–3s · hdhfhggg8/W49/hào hứng.mp4 (dùng cho clip vui; trùng bài 8/12, Lee 08.12)",
+          "src": "media/2026-12-07/readista/ugc-react/hdhfhggg8/ugc.mp4?v=5a85b652"
+        }
+      ],
       "slide_text": [],
       "video_text": [],
       "plan_req": "T2 7/12 · E14 Express · UGC react\n\nHook overlay: pov: your reading timer is a train ride and you can't get off 🚂\nType feature: Reading Express\nUGC (0–3s): clip UGC vui, không voice, hook overlay\nCâu khi mở app: next stop: page 50 🚂\nRef: holmes.readista 21/11 bản \"night train\": 288 view; readista.builder 20/11: 300 view, ER 7,7%; cả 2 trùng ngày tăng\nSound: dùng lại sound của post ref\nCaption: reading but make it a train ride 🚂 #booktok #readingapp #readista #readingexpress\nGhi chú quay: My Book → Start session → Where to? → chọn chip thời lượng → chọn tuyến 15 min Shinjuku → Shibuya (mưa neon, đêm) → vé in ra, tap đục vé → cửa đóng → cảnh cửa sổ chạy, timer đếm. Quay đủ 4–5 giây cảnh cửa sổ. 0–3s clip UGC có hook overlay → cắt sang mở app (câu khi mở app) → clip demo. Đúng 2 text.",
-      "missing": [
-        "clip UGC clip UGC vui, không voice, hook overlay"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-07__readista__ugc-react__holmes.readista",
@@ -9347,5 +9352,5 @@
       ]
     }
   ],
-  "generated": "2026-12-08T22:04:17"
+  "generated": "2026-12-08T22:31:03"
 }
