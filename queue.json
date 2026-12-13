@@ -9408,6 +9408,50 @@
       "missing": []
     },
     {
+      "key": "2026-12-14__readista__ugc-react__thefeelingreader26",
+      "date": "2026-12-14",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "ugc-react",
+      "number": "thefeelingreader26",
+      "variant": "M25",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "confession... i open my reading journal even when i'm not reading",
+      "caption": "i just like looking at it #booktok #readingjournal #bookjournal #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@bookology.app/video/7681696411737427230)",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-14/readista/ugc-react/thefeelingreader26/01.jpg?v=82576122"
+      ],
+      "video": "media/2026-12-14/readista/ugc-react/thefeelingreader26/video.mp4?v=43c57a8d",
+      "videos": [
+        {
+          "label": "Clip UGC 0–3s · thefeelingreader26/wan-3-0-1795000801925 (chin on hand, mouth open, shock; mild)",
+          "src": "media/2026-12-14/readista/ugc-react/thefeelingreader26/ugc.mp4?v=46cf6145"
+        },
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-14/readista/ugc-react/thefeelingreader26/demo.mp4?v=405c09f6"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–3s (clip UGC)",
+          "text": "confession... i open my reading journal even when i'm not reading"
+        },
+        {
+          "t": "khi mở app",
+          "text": "every note and quote i saved, all in one place"
+        }
+      ],
+      "plan_req": "### T2 14/12 · M25 Journal · UGC react\nHook: confession... i open my reading journal even when i'm not reading\nType feature: Memory Lane\nUGC (0-3s): clip UGC soc\nCau khi mo app: every note and quote i saved, all in one place\nRef: https://www.tiktok.com/@bookology.app/video/7681696411737427230 (Bookology 04/09, 14,2K view)\nSound: dung lai sound post ref\nCaption: i just like looking at it #booktok #readingjournal #bookjournal #readista\nGhi chu quay: Tab Memories -> tap 1 cuon da nap 6-9 item (quote, note, anh trang highlight, rating) -> sach mo thanh collage -> tap xem 3-4 memory -> lat 1 polaroid.",
+      "missing": []
+    },
+    {
       "key": "2026-12-14__stombers__ua-video__A",
       "date": "2026-12-14",
       "app": "stombers",
@@ -9621,6 +9665,42 @@
       "slide_text": [],
       "video_text": [],
       "plan_req": "T3 15/12 · Color hunt · Video A · Sophie\n\nHook: i love gen z cause wdym my friends and i go color hunting together now 😭\nFormat: i love gen z cause wdym…\nDemo: CW2\nSound: plan không ghi (chọn theo hook library)\nChỉ nội dung — không app demo, UGC clip hay ảnh trên queue (Lee 13.12)\nCảm xúc UGC: Bất ngờ\nText khi mở app: i need this\nGhi chú quay: Clip demo: Reveal → bài lật → Read everyone's week → lướt board → mở 1 ảnh.",
+      "missing": []
+    },
+    {
+      "key": "2026-12-15__readista__faceless__thefeelingreader26",
+      "date": "2026-12-15",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "faceless",
+      "number": "thefeelingreader26",
+      "variant": "G2",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "sorry goodreads, stars were never enough",
+      "caption": "sorry goodreads #booktok #goodreads #readingjournal #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@thefeelingreader26/video/7714716274084941064)",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-15/readista/faceless/thefeelingreader26/01.jpg?v=8dc33e59"
+      ],
+      "video": "media/2026-12-15/readista/faceless/thefeelingreader26/video.mp4?v=a2b36f9d",
+      "videos": [
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-15/readista/faceless/thefeelingreader26/demo.mp4?v=a2b36f9d"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "từ 0s",
+          "text": "sorry goodreads, stars were never enough (hook nằm trong meta/caption, không đốt vào video)"
+        }
+      ],
+      "plan_req": "### T3 15/12 · G2 Goodreads · Faceless\nHook: sorry goodreads, stars were never enough\nType feature: Memory Lane co rating\nRef: https://www.tiktok.com/@thefeelingreader26/video/7714716274084941064 (02/12, 1.009 view)\nSound: dung lai sound post ref\nCaption: sorry goodreads #booktok #goodreads #readingjournal #readista\nGhi chu quay: Mo 1 cuon co rating, quote va note trong Memory Lane, cho thay \"hon ca sao\". Chon cuon khac ban 2/12.",
       "missing": []
     },
     {
@@ -9840,6 +9920,50 @@
       "missing": []
     },
     {
+      "key": "2026-12-16__readista__ugc-react__thefeelingreader26",
+      "date": "2026-12-16",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "ugc-react",
+      "number": "thefeelingreader26",
+      "variant": "T11",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "300 books on my TBR and i'm only finding this NOW?!",
+      "caption": "my tbr has consequences now #booktok #tbr #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@taberplfc4k/video/7708997158548163853)",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-16/readista/ugc-react/thefeelingreader26/01.jpg?v=00176eb4"
+      ],
+      "video": "media/2026-12-16/readista/ugc-react/thefeelingreader26/video.mp4?v=217f6bb4",
+      "videos": [
+        {
+          "label": "Clip UGC 0–3s · thefeelingreader26/wan-3-0-1794825696724 (pretzel, wide-eyed surprise; mild)",
+          "src": "media/2026-12-16/readista/ugc-react/thefeelingreader26/ugc.mp4?v=d0758c0f"
+        },
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-16/readista/ugc-react/thefeelingreader26/demo.mp4?v=37f380a5"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–3s (clip UGC)",
+          "text": "300 books on my TBR and i'm only finding this NOW?!"
+        },
+        {
+          "t": "khi mở app",
+          "text": "add failed. read one first. please."
+        }
+      ],
+      "plan_req": "### T4 16/12 · T11 TBR · UGC react\nHook: 300 books on my TBR and i'm only finding this NOW?!\nType feature: TBR Tower\nUGC (0-3s): clip UGC soc\nCau khi mo app: \"add failed. read one first. please.\"\nRef: https://www.tiktok.com/@taberplfc4k/video/7708997158548163853 (17/11, 434 view, ER 6,7%)\nSound: dung lai sound post ref\nCaption: my tbr has consequences now #booktok #tbr #readista\nGhi chu quay: Account co san 30+ cuon To read -> Add them 1 cuon -> thap lac -> do -> \"Add failed.\" + mascot \"Read one first. Please.\"",
+      "missing": []
+    },
+    {
       "key": "2026-12-16__stombers__ua-video__A",
       "date": "2026-12-16",
       "app": "stombers",
@@ -10053,6 +10177,37 @@
       "slide_text": [],
       "video_text": [],
       "plan_req": "T5 17/12 · Color hunt · Slide · lưới ảnh color hunt (6 slide) · Sophie\n\nHook: told my best friend i miss her and she started a color hunt for us\nFormat: told my best friend i miss her… (lưới ảnh)\nDemo: Màn Color hunt\nSound: plan không ghi (chọn theo hook library)\nChỉ nội dung — không app demo, UGC clip hay ảnh trên queue (Lee 13.12)\nCảm xúc: Xúc động\nSlide 1 · Ảnh bạn bè, cảm xúc vui · text: told my best friend i miss her and she started a color hunt for us\nSlide 2 · Lưới 3×3 ảnh cùng 1 màu · text: her week\nSlide 3 · Lưới 3×3 màu khác · text: her week\nSlide 4 · Lưới 3×3 màu khác · text: my week\nSlide 5 · Ảnh chụp màn This week's color hunt · text: sunday we get everyone's week in one place\nSlide 6 · Ảnh selfie, cảm xúc vui · text: (để trống)",
+      "missing": []
+    },
+    {
+      "key": "2026-12-17__readista__faceless__thefeelingreader26",
+      "date": "2026-12-17",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "faceless",
+      "number": "thefeelingreader26",
+      "variant": "D6",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "having a bookshelf inside your book tracker is kinda chic",
+      "caption": "kinda chic, right? #booktok #bookshelf #booktracker #readista",
+      "music": "người đăng tự chọn",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-17/readista/faceless/thefeelingreader26/01.jpg?v=bbf469c1",
+        "media/2026-12-17/readista/faceless/thefeelingreader26/02.jpg?v=e769ee7b",
+        "media/2026-12-17/readista/faceless/thefeelingreader26/03.jpg?v=cdf81a35",
+        "media/2026-12-17/readista/faceless/thefeelingreader26/04.jpg?v=37a547b8",
+        "media/2026-12-17/readista/faceless/thefeelingreader26/05.jpg?v=eb59bb75",
+        "media/2026-12-17/readista/faceless/thefeelingreader26/06.jpg?v=a742f10a"
+      ],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "plan_req": "### T5 17/12 · D6 Decor · Faceless (slide)\nHook: having a bookshelf inside your book tracker is kinda chic\nType feature: Ke sach ao: style + decor\nRef: https://www.tiktok.com/@bookology.app/video/7672796502879735070 (11/08, 1,1M view; ban goc la video, minh lam slide)\nSound: nguoi dang tu chon\nCaption: kinda chic, right? #booktok #bookshelf #booktracker #readista\nGhi chu quay: Slide 1: anh ke sach that am ap + hook. Slide 2-4: anh chup ke trong app o 3 style, 1 style co den day va nen. Slide 5: Memory Lane 1 cuon. Toi da 5 slide.",
       "missing": []
     },
     {
@@ -10272,6 +10427,50 @@
       "missing": []
     },
     {
+      "key": "2026-12-18__readista__ugc-react__thefeelingreader26",
+      "date": "2026-12-18",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "ugc-react",
+      "number": "thefeelingreader26",
+      "variant": "M20",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "never thought i'd keep a reading journal. then i found this",
+      "caption": "my reading journal is a scrapbook now #booktok #readingjournal #bookjournal #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@thefeelingreader26/video/7715816927570054408)",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-18/readista/ugc-react/thefeelingreader26/01.jpg?v=5631c4a4"
+      ],
+      "video": "media/2026-12-18/readista/ugc-react/thefeelingreader26/video.mp4?v=dbde33d4",
+      "videos": [
+        {
+          "label": "Clip UGC 0–3s · thefeelingreader26/wan-3-0-1795001535757 (talking to camera, smiling; excited)",
+          "src": "media/2026-12-18/readista/ugc-react/thefeelingreader26/ugc.mp4?v=8033c353"
+        },
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-18/readista/ugc-react/thefeelingreader26/demo.mp4?v=e541281e"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "0–3s (clip UGC)",
+          "text": "never thought i'd keep a reading journal. then i found this"
+        },
+        {
+          "t": "khi mở app",
+          "text": "every note and quote i saved, all in one place"
+        }
+      ],
+      "plan_req": "### T6 18/12 · M20 Journal · UGC react\nHook: never thought i'd keep a reading journal. then i found this\nType feature: Memory Lane\nUGC (0-3s): clip UGC hao hung\nCau khi mo app: every note and quote i saved, all in one place\nRef: https://www.tiktok.com/@thefeelingreader26/video/7715816927570054408 (05/12, 1.003 view; theo plan W49 la M20, can Tee xac nhan hook overlay)\nSound: dung lai sound post ref\nCaption: my reading journal is a scrapbook now #booktok #readingjournal #bookjournal #readista\nGhi chu quay: Tab Memories -> mo 1 cuon khac cuon o M25 (14/12) -> collage -> tap 3-4 memory -> lat 1 polaroid.",
+      "missing": []
+    },
+    {
       "key": "2026-12-18__stombers__ua-video__A",
       "date": "2026-12-18",
       "app": "stombers",
@@ -10485,6 +10684,42 @@
       "slide_text": [],
       "video_text": [],
       "plan_req": "T7 19/12 · Color hunt · Slide · tips listicle (6 slide) · Sophie\n\nHook: how to miss your friends a little less\nFormat: Tips listicle\nDemo: Màn Color hunt\nSound: plan không ghi (chọn theo hook library)\nChỉ nội dung — không app demo, UGC clip hay ảnh trên queue (Lee 13.12)\nCảm xúc: Buồn\nSlide 1 · Ảnh selfie, cảm xúc nhớ hoặc buồn · text: how to miss your friends a little less\nSlide 2 · Ảnh chụp màn hình cuộc gọi video · text: 1. one long call a week\nSlide 3 · Ảnh chụp màn hình playlist · text: 2. a shared playlist\nSlide 4 · Ảnh chụp màn hình tin nhắn · text: 3. send the boring updates too\nSlide 5 · Ảnh chụp màn This week's color hunt · text: 4. a color hunt every week, then we read everyone's week on sunday\nSlide 6 · Ảnh tự chọn về chuyến đi gặp nhau · text: 5. always have the next visit planned",
+      "missing": []
+    },
+    {
+      "key": "2026-12-19__readista__faceless__thefeelingreader26",
+      "date": "2026-12-19",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "faceless",
+      "number": "thefeelingreader26",
+      "variant": "S1",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "scan a book spine for my bookshelf",
+      "caption": "no more typing book titles #booktok #scanbook #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@thefeelingreader26/video/7709132156756413714)",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-19/readista/faceless/thefeelingreader26/01.jpg?v=3b96e7dc"
+      ],
+      "video": "media/2026-12-19/readista/faceless/thefeelingreader26/video.mp4?v=3a949f6e",
+      "videos": [
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-19/readista/faceless/thefeelingreader26/demo.mp4?v=3a949f6e"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "từ 0s",
+          "text": "scan a book spine for my bookshelf (hook nằm trong meta/caption, không đốt vào video)"
+        }
+      ],
+      "plan_req": "### T7 19/12 · S1 Scan · Faceless\nHook: scan a book spine for my bookshelf\nType feature: Scan gay sach\nRef: https://www.tiktok.com/@thefeelingreader26/video/7709132156756413714 (17/11, 900 view; Bookology 1,5M)\nSound: dung lai sound post ref\nCaption: no more typing book titles #booktok #scanbook #readista\nGhi chu quay: Cam sach that dung doc, scan gay -> book detail -> Add to shelf. Scan 2-3 cuon lien, ket thuc o ke co den day.",
       "missing": []
     },
     {
@@ -10704,6 +10939,42 @@
       "missing": []
     },
     {
+      "key": "2026-12-20__readista__faceless__thefeelingreader26",
+      "date": "2026-12-20",
+      "app": "readista",
+      "app_name": "Readista",
+      "format": "faceless",
+      "number": "thefeelingreader26",
+      "variant": "V4a",
+      "accounts": [
+        "thefeelingreader26"
+      ],
+      "title": "i DNF'd ONE book and this happened",
+      "caption": "i didn't finish ONE book and my reading app did this #booktok #dnf #readista",
+      "music": "dùng lại sound của post ref (https://www.tiktok.com/@hdhfhggg8/video/7709008160891079949)",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-20/readista/faceless/thefeelingreader26/01.jpg?v=bf1564ec"
+      ],
+      "video": "media/2026-12-20/readista/faceless/thefeelingreader26/video.mp4?v=262fea18",
+      "videos": [
+        {
+          "label": "Demo app quay trên iPhone 17e sim",
+          "src": "media/2026-12-20/readista/faceless/thefeelingreader26/demo.mp4?v=262fea18"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "từ 0s",
+          "text": "i DNF'd ONE book and this happened (hook nằm trong meta/caption, không đốt vào video)"
+        }
+      ],
+      "plan_req": "### CN 20/12 · V4a DNF · Faceless\nHook: i DNF'd ONE book and this happened\nType feature: DNF (Did not finish)\nRef: https://www.tiktok.com/@hdhfhggg8/video/7709008160891079949 (17/11, 602 view; relatable.bri 929K)\nSound: dung lai sound post ref\nCaption: i didn't finish ONE book and my reading app did this #booktok #dnf #readista\nGhi chu quay: My Book (sach doc do ~40%) -> status -> Didn't finish -> hieu ung Funeral, giu khung cuoi 2 giay.\n\n## 4. Do luong va cau hoi mo\nCham moi post sau 48h so voi median kenh (842). >=700 view & ER 5-8%: giu angle, xoay hook; <400 view & ER<3%: bo hook tren kenh. Doc cuoi tuan: M25, M20 vs M24 (909); D6 vs ke dep (876); DNF lan dau.\nCau hoi mo: so download/ER can dashboard; M8 (7/12) & D6 (12/12) W50 khong thay dang; post 1.003 view 5/12 co dung hook M20; ngay dang theo UTC.",
+      "missing": []
+    },
+    {
       "key": "2026-12-20__stombers__ua-video__A",
       "date": "2026-12-20",
       "app": "stombers",
@@ -10836,21 +11107,6 @@
       ]
     },
     {
-      "app": "no-contact",
-      "app_name": "Better off",
-      "accounts": [
-        "Natalie",
-        "Bette",
-        "Mira",
-        "Ava",
-        "Peyton",
-        "Luna",
-        "Chloe",
-        "Emma",
-        "Lily"
-      ]
-    },
-    {
       "app": "readista",
       "app_name": "Readista",
       "accounts": [
@@ -10874,5 +11130,5 @@
       ]
     }
   ],
-  "generated": "2026-12-13T23:58:16"
+  "generated": "2026-12-14T00:46:29"
 }
