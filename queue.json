@@ -12329,291 +12329,331 @@
       "missing": []
     },
     {
-      "key": "2026-12-19__no-contact__F__emma",
+      "key": "2026-12-19__no-contact__COPY__bette",
       "date": "2026-12-19",
       "app": "no-contact",
       "app_name": "Better off",
-      "format": "F",
-      "number": "emma",
-      "variant": "F",
-      "accounts": [
-        "Emma"
-      ],
-      "title": "missed you today but I remembered losing me was your decision",
-      "caption": "thats my why not @Better off app #nocontact #healingjourney #moveon",
-      "music": "sonido original · <3",
-      "music_url": "https://www.tiktok.com/music/sonido-original-7073236809626569478",
-      "is_aigc": true,
-      "slides": [
-        "media/2026-12-19/no-contact/F/emma/01.jpg?v=d1d901d4",
-        "media/2026-12-19/no-contact/F/emma/02.jpg?v=2556f2a6",
-        "media/2026-12-19/no-contact/F/emma/03.jpg?v=ff609c4a",
-        "media/2026-12-19/no-contact/F/emma/04.jpg?v=b40cd9e7",
-        "media/2026-12-19/no-contact/F/emma/05.jpg?v=909ca7c2"
-      ],
-      "video": "",
-      "videos": [],
-      "slide_text": [
-        "missed you today but I remembered losing me was your decision",
-        "missed you today but I remembered how easy it was for you to leave",
-        "missed you today but I remembered if you loved me you would've fought for me",
-        "missed you today but I remembered how easy it was for you to move on",
-        "thats my why not"
-      ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · F \"missed you today but I remembered losing me was your decision\" (5 slide)\n\nRef: [Natalie 16/11, 175,9K](https://www.tiktok.com/@natalie.wilson5182/photo/7708578905631804702) · Sound: [sonido original · <3](https://www.tiktok.com/music/sonido-original-7073236809626569478)\n\nCaption: thats my why not @Better off app #nocontact #healingjourney #moveon\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | missed you today but I remembered losing me was your decision | Selfie thờ ơ |\n| 2 | missed you today but I remembered how easy it was for you to leave | Selfie thờ ơ |\n| 3 | missed you today but I remembered if you loved me you would've fought for me | Selfie khóc |\n| 4 | missed you today but I remembered how easy it was for you to move on | Selfie buồn |\n| 5 | thats my why not | Widget đồng hồ cát \"46 days no contact\" |",
-      "missing": []
-    },
-    {
-      "key": "2026-12-19__no-contact__K1__luna",
-      "date": "2026-12-19",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "K1",
-      "number": "luna",
-      "variant": "K1",
-      "accounts": [
-        "Luna"
-      ],
-      "title": "just so you know, they always comeback",
-      "caption": "things'll be fine. would you want a buddy like this? #comeback #relationship #love #nocontact",
-      "music": "original sound · ❀",
-      "music_url": "https://www.tiktok.com/music/original-sound-7691825425097575199",
-      "is_aigc": true,
-      "slides": [
-        "media/2026-12-19/no-contact/K1/luna/01.jpg?v=734789b0",
-        "media/2026-12-19/no-contact/K1/luna/02.jpg?v=1269c341",
-        "media/2026-12-19/no-contact/K1/luna/03.jpg?v=0983d7a3",
-        "media/2026-12-19/no-contact/K1/luna/04.jpg?v=0802b98b",
-        "media/2026-12-19/no-contact/K1/luna/05.jpg?v=bed6d6c0",
-        "media/2026-12-19/no-contact/K1/luna/06.jpg?v=7c501d82"
-      ],
-      "video": "",
-      "videos": [],
-      "slide_text": [
-        "just so you know, they always comeback",
-        "whether it's a week",
-        "2 weeks..",
-        "3 weeks..",
-        "a month..",
-        "they always comeback ❤️‍🩹"
-      ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · K1 \"just so you know, they always comeback\" + buddy ngủ (6 slide)\n\nRef: [Natalie 21/11, 215K](https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829) · Sound: [original sound · ❀](https://www.tiktok.com/music/original-sound-7691825425097575199)\n\nCaption: things'll be fine @Better off app #comeback #relationship #love #nocontact\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | just so you know, they always comeback | Selfie thờ ơ |\n| 2 | whether it's a week | Selfie khóc |\n| 3 | 2 weeks.. | Selfie buồn |\n| 4 | 3 weeks.. | Selfie thờ ơ |\n| 5 | a month.. | Màn Home buddy ngủ trên bãi cỏ, 30 ngày |\n| 6 | they always comeback ❤️‍🩹 | Screenshot tin nhắn anh ấy: \"I love you\" / \"I'm so sorry for pushing us apart. I know I messed up in a lot of places...\" / \"I miss you more than anything\" / \"I really wish I handled things differently\" |",
-      "missing": []
-    },
-    {
-      "key": "2026-12-19__no-contact__K3__natalie",
-      "date": "2026-12-19",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "K3",
-      "number": "natalie",
-      "variant": "K3",
-      "accounts": [
-        "Natalie"
-      ],
-      "title": "11/23/2026 day 1 of no contact finishing this when he texts me",
-      "caption": "just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
-      "music": "Deep · Peter Sandberg",
-      "music_url": "https://www.tiktok.com/music/Deep-6709436570857900034",
-      "is_aigc": true,
-      "slides": [
-        "media/2026-12-19/no-contact/K3/natalie/01.jpg?v=e9c7aa96",
-        "media/2026-12-19/no-contact/K3/natalie/02.jpg?v=23ebccd3",
-        "media/2026-12-19/no-contact/K3/natalie/03.jpg?v=7ac78554",
-        "media/2026-12-19/no-contact/K3/natalie/04.jpg?v=5fe82616",
-        "media/2026-12-19/no-contact/K3/natalie/05.jpg?v=12b05e5e",
-        "media/2026-12-19/no-contact/K3/natalie/06.jpg?v=f3f353f3"
-      ],
-      "video": "",
-      "videos": [],
-      "slide_text": [
-        "11/23/2026 day 1 of no contact finishing this when he texts me",
-        "day 7 silence radio..",
-        "day 10 still nothing..",
-        "day 18 i almost texted him..",
-        "day 26 i'm going crazy..",
-        "then this happens.."
-      ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · K3 \"day 1 of no contact finishing this when he texts me\" (6 slide)\n\nRef: [Natalie 30/11, 83,2K](https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645) · Sound: [Deep · Peter Sandberg](https://www.tiktok.com/music/Deep-6709436570857900034)\n\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 11/23/2026 day 1 of no contact finishing this when he texts me | Selfie khóc |\n| 2 | day 7 silence radio.. | Selfie buồn |\n| 3 | day 10 still nothing.. | Selfie thờ ơ |\n| 4 | day 18 i almost texted him.. | Selfie buồn |\n| 5 | day 26 i'm going crazy.. | Màn Home đồng hồ cát 26 DAYS |\n| 6 | then this happens.. | Screenshot tin nhắn anh ấy: \"I still love you\" / \"I'm sorry for pushing us so far apart. I screwed up in a lot of ways...\" / \"But I miss you more than anything in this world\" / \"I wish I did so many things differently\" |",
-      "missing": []
-    },
-    {
-      "key": "2026-12-19__no-contact__K4__bette",
-      "date": "2026-12-19",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "K4",
+      "format": "COPY",
       "number": "bette",
-      "variant": "K4",
+      "variant": "COPY-A",
       "accounts": [
         "Bette"
       ],
-      "title": "3 hours no contact",
-      "caption": "don't let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
-      "music": "original sound · dqisy15",
-      "music_url": "https://www.tiktok.com/music/original-sound-7629435756381686541",
+      "title": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there",
+      "caption": "Ugh.. almost thereeee🥺 tracking with @Better off app #nocontact #nocontactrule #relationships",
+      "music": "original sound · 🎶 Sped Up Songs 🎶",
+      "music_url": "https://www.tiktok.com/music/original-sound-7617133104947464962",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-19/no-contact/K4/bette/01.jpg?v=4b4089f8",
-        "media/2026-12-19/no-contact/K4/bette/02.jpg?v=2af25489",
-        "media/2026-12-19/no-contact/K4/bette/03.jpg?v=8d9ae56e",
-        "media/2026-12-19/no-contact/K4/bette/04.jpg?v=9d6b92d9",
-        "media/2026-12-19/no-contact/K4/bette/05.jpg?v=381443ac",
-        "media/2026-12-19/no-contact/K4/bette/06.jpg?v=bbfb712b"
+        "media/2026-12-19/no-contact/COPY/bette/01.jpg?v=5402ad7e"
       ],
       "video": "",
-      "videos": [],
-      "slide_text": [
-        "3 hours no contact",
-        "1 week no contact",
-        "1 month no contact",
-        "2 months no contact",
-        "...and then this happens",
-        "don't let them ruin your peace"
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/bette/ugc.mp4?v=fd45245f"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/bette/demo.mp4?v=1023a493"
+        }
       ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · K4 \"3 hours no contact\" (6 slide)\n\nRef: [krissy.single.era 3,8M](https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030) · Sound: [original sound · dqisy15](https://www.tiktok.com/music/original-sound-7629435756381686541)\n\nCaption: don't let them ruin your peace @Better off app #nocontact #healingjourney #breakup\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 3 hours no contact | Selfie thờ ơ |\n| 2 | 1 week no contact | Selfie khóc |\n| 3 | 1 month no contact | Selfie glow-up |\n| 4 | 2 months no contact | Selfie vui |\n| 5 | ...and then this happens | Screenshot iMessage: anh ấy \"happy bday bunny 🤍\" / mình \"that was yesterday.\" / anh ấy \"i know i just didn't want to ruin it for you\" |\n| 6 | don't let them ruin your peace | Màn Home đồng hồ cát 71 DAYS |",
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@niaa.healing/video/7718273027540028686\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | trying not to cry during no contact because i remembered there's a 4 week rule and im almost there | Clip UGC lái xe (Drive Bette) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 26 DAYS, tên Olivia |",
       "missing": []
     },
     {
-      "key": "2026-12-19__no-contact__K5__peyton",
+      "key": "2026-12-19__no-contact__COPY__chloe",
       "date": "2026-12-19",
       "app": "no-contact",
       "app_name": "Better off",
-      "format": "K5",
-      "number": "peyton",
-      "variant": "K5",
-      "accounts": [
-        "Peyton"
-      ],
-      "title": "1 day not texting him",
-      "caption": "🥰 @Better off app #nocontact #movingon #healing #detachment",
-      "music": "sonido original · CANCIONES",
-      "music_url": "https://www.tiktok.com/music/sonido-original-6956417149732784901",
-      "is_aigc": true,
-      "slides": [
-        "media/2026-12-19/no-contact/K5/peyton/01.jpg?v=77e4c570",
-        "media/2026-12-19/no-contact/K5/peyton/02.jpg?v=37443c73",
-        "media/2026-12-19/no-contact/K5/peyton/03.jpg?v=a8adb77c",
-        "media/2026-12-19/no-contact/K5/peyton/04.jpg?v=0f888fb9",
-        "media/2026-12-19/no-contact/K5/peyton/05.jpg?v=a6888b0d",
-        "media/2026-12-19/no-contact/K5/peyton/06.jpg?v=634cee97"
-      ],
-      "video": "",
-      "videos": [],
-      "slide_text": [
-        "1 day not texting him",
-        "1 week not texting him",
-        "1 month not texting him",
-        "3 months not texting him",
-        "1 year no contact",
-        "and then this... he finally felt my absence after I got my energy back"
-      ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · K5 \"1 day not texting him\" (6 slide)\n\nRef: [glowupkat 1,6M](https://www.tiktok.com/@glowupkat/photo/7671151395948465421) · Sound: [sonido original · CANCIONES](https://www.tiktok.com/music/sonido-original-6956417149732784901)\n\nCaption: 🥰 @Better off app #nocontact #movingon #healing #detachment\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 1 day not texting him | Selfie khóc |\n| 2 | 1 week not texting him | Selfie buồn |\n| 3 | 1 month not texting him | Selfie glow-up |\n| 4 | 3 months not texting him | Selfie vui |\n| 5 | 1 year no contact | Màn Home đồng hồ cát 378 DAYS |\n| 6 | and then this... he finally felt my absence after I got my energy back | Screenshot tin nhắn anh ấy: \"Hey, how are you? Would you be open to grabbing coffee and catching up?\" / \"I miss you so much\" / \"I'm sorry for everything. Can we try again and do it right this time?\" |",
-      "missing": []
-    },
-    {
-      "key": "2026-12-19__no-contact__K6__chloe",
-      "date": "2026-12-19",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "K6",
+      "format": "COPY",
       "number": "chloe",
-      "variant": "K6",
+      "variant": "COPY-C",
       "accounts": [
         "Chloe"
       ],
-      "title": "5 hours no contact",
-      "caption": "girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
-      "music": "original sound · jae",
-      "music_url": "https://www.tiktok.com/music/original-sound-7680822981849385742",
+      "title": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together",
+      "caption": "🥹 @Better off app is the ONLY thing getting me through it #nocontact #healing #healingjourney #heartbreak #nocontactrule",
+      "music": "original sound · biology emo",
+      "music_url": "https://www.tiktok.com/music/original-sound-7556379856720775949",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-19/no-contact/K6/chloe/01.jpg?v=93be5cd3",
-        "media/2026-12-19/no-contact/K6/chloe/02.jpg?v=a66cd306",
-        "media/2026-12-19/no-contact/K6/chloe/03.jpg?v=4bafa5e6",
-        "media/2026-12-19/no-contact/K6/chloe/04.jpg?v=de802ab5",
-        "media/2026-12-19/no-contact/K6/chloe/05.jpg?v=7e3be7e4",
-        "media/2026-12-19/no-contact/K6/chloe/06.jpg?v=48936460"
+        "media/2026-12-19/no-contact/COPY/chloe/01.jpg?v=f6d9635d"
       ],
       "video": "",
-      "videos": [],
-      "slide_text": [
-        "5 hours no contact",
-        "1 month no contact",
-        "3 months no contact",
-        "6 month no contact",
-        "...almost one year of no contact and then this happens",
-        "girl to girl, would you reply?"
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/chloe/ugc.mp4?v=91843c9d"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/chloe/demo.mp4?v=d00f810f"
+        }
       ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · K6 \"5 hours no contact\" (6 slide)\n\nRef: [krissy.single.era 750K](https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903) · Sound: [original sound · jae](https://www.tiktok.com/music/original-sound-7680822981849385742)\n\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 5 hours no contact | Selfie thờ ơ |\n| 2 | 1 month no contact | Selfie thờ ơ |\n| 3 | 3 months no contact | Selfie buồn |\n| 4 | 6 month no contact | Selfie glow-up |\n| 5 | ...almost one year of no contact and then this happens | Screenshot iMessage \"Today 3:43 PM\", tin nhắn anh ấy: \"i'm so nervous sending this right now but i can't stop thinking about you and i feel awful. it's been so long since we last spoke and i know we didn't end on good terms. maybe you hate me, i'd understand. but i spent this past year working on myself, no girls, no instagram, no snap. i've been going to church and i've really turned my life around. i know you're the one for me. i think about you every day and i know i hurt you, but i can give you what you deserve. can we meet up in person and talk about things?\" |\n| 6 | girl to girl, would you reply? | Màn Home đồng hồ cát 335 DAYS |",
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
+        },
+        {
+          "t": "Clip 2 (app)",
+          "text": "...but i'm finally starting to heal"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@itsdanniehealing/video/7701543682079575309\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip UGC lái xe (Drive Chloe) |\n| 5–13 | ...but i'm finally starting to heal | Bấm mở app Better off → Home đồng hồ cát 19 DAYS, tên Chloe |",
       "missing": []
     },
     {
-      "key": "2026-12-19__no-contact__L2__lyli",
+      "key": "2026-12-19__no-contact__COPY__emma",
       "date": "2026-12-19",
       "app": "no-contact",
       "app_name": "Better off",
-      "format": "L2",
+      "format": "COPY",
+      "number": "emma",
+      "variant": "COPY-B",
+      "accounts": [
+        "Emma"
+      ],
+      "title": "those who survived no contact do they ever come back?",
+      "caption": "the answer is likely no so i got @Better off app #nocontact #breakup",
+      "music": "original sound · 🐝",
+      "music_url": "https://www.tiktok.com/music/original-sound-7688897480436779789",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-19/no-contact/COPY/emma/01.jpg?v=574b5179"
+      ],
+      "video": "",
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/emma/ugc.mp4?v=46140055"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/emma/demo.mp4?v=a621c504"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "those who survived no contact do they ever come back?"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@nias.healing/video/7718428740862119198\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | those who survived no contact do they ever come back? | Clip UGC lái xe (Drive Emma) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 63 DAYS, tên Emma |",
+      "missing": []
+    },
+    {
+      "key": "2026-12-19__no-contact__COPY__luna",
+      "date": "2026-12-19",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "COPY",
+      "number": "luna",
+      "variant": "COPY-B",
+      "accounts": [
+        "Luna"
+      ],
+      "title": "those who survived no contact do they ever come back?",
+      "caption": "the answer is likely no so i got @Better off app #nocontact #breakup",
+      "music": "original sound · 🐝",
+      "music_url": "https://www.tiktok.com/music/original-sound-7688897480436779789",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-19/no-contact/COPY/luna/01.jpg?v=46b2db6c"
+      ],
+      "video": "",
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/luna/ugc.mp4?v=43ae07bc"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/luna/demo.mp4?v=a1a91536"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "those who survived no contact do they ever come back?"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@nias.healing/video/7718428740862119198\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | those who survived no contact do they ever come back? | Clip UGC lái xe (Drive Luna) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 41 DAYS, tên Luna |",
+      "missing": []
+    },
+    {
+      "key": "2026-12-19__no-contact__COPY__lyli",
+      "date": "2026-12-19",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "COPY",
       "number": "lyli",
-      "variant": "L2",
+      "variant": "COPY-C",
       "accounts": [
         "Lily"
       ],
-      "title": "blocked him on everything. 6 months of no contact. he can't stop showing up in my dreams. unknown number a few days later..",
-      "caption": "or stay with @Better off app? #nocontact #comeback",
-      "music": "sonido original · El Migue",
-      "music_url": "https://www.tiktok.com/music/sonido-original-7240297764406496006",
+      "title": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together",
+      "caption": "🥹 @Better off app is the ONLY thing getting me through it #nocontact #healing #healingjourney #heartbreak #nocontactrule",
+      "music": "original sound · biology emo",
+      "music_url": "https://www.tiktok.com/music/original-sound-7556379856720775949",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-19/no-contact/L2/lyli/01.jpg?v=557d19c1",
-        "media/2026-12-19/no-contact/L2/lyli/02.jpg?v=36191c00"
+        "media/2026-12-19/no-contact/COPY/lyli/01.jpg?v=6605a82b"
       ],
       "video": "",
-      "videos": [],
-      "slide_text": [
-        "blocked him on everything. 6 months of no contact. he can't stop showing up in my dreams. unknown number a few days later..",
-        "is it..a new start?"
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/lyli/ugc.mp4?v=8f18d477"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/lyli/demo.mp4?v=a2d20ddc"
+        }
       ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · L2 \"blocked him on everything. 6 months of no contact...\" (2 slide)\n\nRef: [Natalie 29/11, 21,5K](https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815) · Sound: [sonido original · El Migue](https://www.tiktok.com/music/sonido-original-7240297764406496006)\n\nCaption: or stay with @Better off app? #nocontact #comeback\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | blocked him on everything. 6 months of no contact. he can't stop showing up in my dreams. unknown number a few days later.. | Selfie thờ ơ |\n| 2 | is it..a new start? | Widget đồng hồ cát \"199 days no contact\" + thông báo Messages: \"hey... i know i have no right texting you after everything i put you through, but i couldn't pretend i'm okay anymore. i miss you more than i ever expected to, and losing you made me realize how badly i messed everything up. i'm not asking for forgiveness or another chance, i just needed to be honest with you for once.\" |",
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
+        },
+        {
+          "t": "Clip 2 (app)",
+          "text": "...but i'm finally starting to heal"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@itsdanniehealing/video/7701543682079575309\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip UGC lái xe (Drive Lily) |\n| 5–13 | ...but i'm finally starting to heal | Bấm mở app Better off → Home đồng hồ cát 22 DAYS, tên Lyli |",
       "missing": []
     },
     {
-      "key": "2026-12-19__no-contact__L__mira",
+      "key": "2026-12-19__no-contact__COPY__mira",
       "date": "2026-12-19",
       "app": "no-contact",
       "app_name": "Better off",
-      "format": "L",
+      "format": "COPY",
       "number": "mira",
-      "variant": "L",
+      "variant": "COPY-A",
       "accounts": [
         "Mira"
       ],
-      "title": "blocked him on everything. a year of no contact. he can't stop showing up in my dreams. unknown number a few days later..",
-      "caption": "or stay with @Better off app? #nocontact #comeback",
-      "music": "original sound · dumbeblonde12.0",
-      "music_url": "https://www.tiktok.com/music/original-sound-7679931018547071774",
+      "title": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there",
+      "caption": "Ugh.. almost thereeee🥺 tracking with @Better off app #nocontact #nocontactrule #relationships",
+      "music": "original sound · 🎶 Sped Up Songs 🎶",
+      "music_url": "https://www.tiktok.com/music/original-sound-7617133104947464962",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-19/no-contact/L/mira/01.jpg?v=a3c06ad5",
-        "media/2026-12-19/no-contact/L/mira/02.jpg?v=08324310",
-        "media/2026-12-19/no-contact/L/mira/03.jpg?v=6ca28ca9"
+        "media/2026-12-19/no-contact/COPY/mira/01.jpg?v=1ca187c0"
       ],
       "video": "",
-      "videos": [],
-      "slide_text": [
-        "blocked him on everything. a year of no contact. he can't stop showing up in my dreams. unknown number a few days later..",
-        "",
-        "say goodbye to my streak.."
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/mira/ugc.mp4?v=51d5ca8c"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/mira/demo.mp4?v=960e7a5b"
+        }
       ],
-      "video_text": [],
-      "plan_req": "T7 19/12 · L \"blocked him on everything. a year of no contact...\" (3 slide)\n\nRef: [Natalie 1/11, 16,7K](https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455) · Sound: [original sound · dumbeblonde12.0](https://www.tiktok.com/music/original-sound-7679931018547071774)\n\nCaption: or stay with @Better off app? #nocontact #comeback\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | blocked him on everything. a year of no contact. he can't stop showing up in my dreams. unknown number a few days later.. | Selfie thờ ơ |\n| 2 |  | Screenshot iMessage số lạ \"Today 23:03\": \"hi... I came across something today that reminded me of you and it made me realise how much I miss what we had. I know I hurt you and you probably don't want to hear from me. but if you ever want to talk again, I'd really like to see you..\" + \"The sender is not in your contact list. Report Junk\" |\n| 3 | say goodbye to my streak.. | Widget đồng hồ cát \"365 days no contact\" |",
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@niaa.healing/video/7718273027540028686\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | trying not to cry during no contact because i remembered there's a 4 week rule and im almost there | Clip UGC lái xe (Drive Mira) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 24 DAYS, tên Mira |",
+      "missing": []
+    },
+    {
+      "key": "2026-12-19__no-contact__COPY__natalie",
+      "date": "2026-12-19",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "COPY",
+      "number": "natalie",
+      "variant": "COPY-B",
+      "accounts": [
+        "Natalie"
+      ],
+      "title": "those who survived no contact do they ever come back?",
+      "caption": "the answer is likely no so i got @Better off app #nocontact #breakup",
+      "music": "original sound · 🐝",
+      "music_url": "https://www.tiktok.com/music/original-sound-7688897480436779789",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-19/no-contact/COPY/natalie/01.jpg?v=105e4a45"
+      ],
+      "video": "",
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/natalie/ugc.mp4?v=ef4d6fc7"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/natalie/demo.mp4?v=00d0163a"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "those who survived no contact do they ever come back?"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@nias.healing/video/7718428740862119198\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | those who survived no contact do they ever come back? | Clip UGC lái xe (Drive Natalie) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 52 DAYS, tên Natalie |",
+      "missing": []
+    },
+    {
+      "key": "2026-12-19__no-contact__COPY__peyton",
+      "date": "2026-12-19",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "COPY",
+      "number": "peyton",
+      "variant": "COPY-A",
+      "accounts": [
+        "Peyton"
+      ],
+      "title": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there",
+      "caption": "Ugh.. almost thereeee🥺 tracking with @Better off app #nocontact #nocontactrule #relationships",
+      "music": "original sound · 🎶 Sped Up Songs 🎶",
+      "music_url": "https://www.tiktok.com/music/original-sound-7617133104947464962",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-19/no-contact/COPY/peyton/01.jpg?v=41d83749"
+      ],
+      "video": "",
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-19/no-contact/COPY/peyton/ugc.mp4?v=2cf8dc3b"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-19/no-contact/COPY/peyton/demo.mp4?v=79ddc694"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "trying not to cry during no contact because i remembered there's a 4 week rule and im almost there"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@niaa.healing/video/7718273027540028686\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | trying not to cry during no contact because i remembered there's a 4 week rule and im almost there | Clip UGC lái xe (Drive Peyton) |\n| 5–13 |  | Bấm mở app Better off → Home đồng hồ cát 25 DAYS, tên Peyton |",
       "missing": []
     },
     {
@@ -12913,6 +12953,50 @@
       "missing": []
     },
     {
+      "key": "2026-12-20__no-contact__COPY__ava",
+      "date": "2026-12-20",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "COPY",
+      "number": "ava",
+      "variant": "COPY-C",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together",
+      "caption": "🥹 @Better off app is the ONLY thing getting me through it #nocontact #healing #healingjourney #heartbreak #nocontactrule",
+      "music": "original sound · biology emo",
+      "music_url": "https://www.tiktok.com/music/original-sound-7556379856720775949",
+      "is_aigc": true,
+      "slides": [
+        "media/2026-12-20/no-contact/COPY/ava/01.jpg?v=565dba4b"
+      ],
+      "video": "",
+      "videos": [
+        {
+          "label": "Clip UGC lái xe 0–5s (Drive)",
+          "src": "media/2026-12-20/no-contact/COPY/ava/ugc.mp4?v=4b073c36"
+        },
+        {
+          "label": "Demo app (bấm mở app → Home)",
+          "src": "media/2026-12-20/no-contact/COPY/ava/demo.mp4?v=8b955f26"
+        }
+      ],
+      "slide_text": [],
+      "video_text": [
+        {
+          "t": "Clip 1 (UGC)",
+          "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
+        },
+        {
+          "t": "Clip 2 (app)",
+          "text": "...but i'm finally starting to heal"
+        }
+      ],
+      "plan_req": "Copy https://www.tiktok.com/@itsdanniehealing/video/7701543682079575309\n\n| Giây | Text | Cảnh |\n| --- | --- | --- |\n| 0–5 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip UGC lái xe (Drive Ava) |\n| 5–13 | ...but i'm finally starting to heal | Bấm mở app Better off → Home đồng hồ cát 23 DAYS, tên Ava |",
+      "missing": []
+    },
+    {
       "key": "2026-12-20__no-contact__F__chloe",
       "date": "2026-12-20",
       "app": "no-contact",
@@ -13098,44 +13182,6 @@
       ],
       "video_text": [],
       "plan_req": "CN 20/12 · K4 \"3 hours no contact\" (6 slide)\n\nRef: [krissy.single.era 3,8M](https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030) · Sound: [original sound · dqisy15](https://www.tiktok.com/music/original-sound-7629435756381686541)\n\nCaption: don't let them ruin your peace @Better off app #nocontact #healingjourney #breakup\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 3 hours no contact | Selfie thờ ơ |\n| 2 | 1 week no contact | Selfie khóc |\n| 3 | 1 month no contact | Selfie glow-up |\n| 4 | 2 months no contact | Selfie vui |\n| 5 | ...and then this happens | Screenshot iMessage: anh ấy \"happy birthday pretty girl\" / mình \"my birthday was yesterday..\" / anh ấy \"i know, i didn't want to mess up your day sorry\" |\n| 6 | don't let them ruin your peace | Màn Home đồng hồ cát 66 DAYS |",
-      "missing": []
-    },
-    {
-      "key": "2026-12-20__no-contact__K5__ava",
-      "date": "2026-12-20",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "K5",
-      "number": "ava",
-      "variant": "K5",
-      "accounts": [
-        "Ava"
-      ],
-      "title": "1 day not texting him",
-      "caption": "🥰 would you use a garden like this? #nocontact #movingon #healing #detachment",
-      "music": "sonido original · CANCIONES",
-      "music_url": "https://www.tiktok.com/music/sonido-original-6956417149732784901",
-      "is_aigc": true,
-      "slides": [
-        "media/2026-12-20/no-contact/K5/ava/01.jpg?v=65efe058",
-        "media/2026-12-20/no-contact/K5/ava/02.jpg?v=3cb19fa2",
-        "media/2026-12-20/no-contact/K5/ava/03.jpg?v=ce9cd2c2",
-        "media/2026-12-20/no-contact/K5/ava/04.jpg?v=d9d90698",
-        "media/2026-12-20/no-contact/K5/ava/05.jpg?v=afeee6c4",
-        "media/2026-12-20/no-contact/K5/ava/06.jpg?v=58d0d1aa"
-      ],
-      "video": "",
-      "videos": [],
-      "slide_text": [
-        "1 day not texting him",
-        "1 week not texting him",
-        "1 month not texting him",
-        "3 months not texting him",
-        "1 year no contact",
-        "and then this... he finally felt my absence after I got my energy back"
-      ],
-      "video_text": [],
-      "plan_req": "CN 20/12 · K5 \"1 day not texting him\" + khu vườn (6 slide)\n\nRef: [glowupkat 1,6M](https://www.tiktok.com/@glowupkat/photo/7671151395948465421) · Sound: [sonido original · CANCIONES](https://www.tiktok.com/music/sonido-original-6956417149732784901)\n\nCaption: 🥰 @Better off app #nocontact #movingon #healing #detachment\n\n| Slide | Text | Hình |\n| --- | --- | --- |\n| 1 | 1 day not texting him | Selfie khóc |\n| 2 | 1 week not texting him | Selfie buồn |\n| 3 | 1 month not texting him | Selfie glow-up |\n| 4 | 3 months not texting him | Selfie vui |\n| 5 | 1 year no contact | Màn Home khu vườn 367 ngày |\n| 6 | and then this... he finally felt my absence after I got my energy back | Screenshot tin nhắn anh ấy: \"Hey, how have you been? Is it possible to grab coffee and catch up?\" / \"I miss you so much\" / \"I'm sorry for everything, can we try again and do it right this time?\" |",
       "missing": []
     },
     {
@@ -13445,5 +13491,5 @@
       ]
     }
   ],
-  "generated": "2026-12-14T02:28:30"
+  "generated": "2026-12-18T13:18:40"
 }

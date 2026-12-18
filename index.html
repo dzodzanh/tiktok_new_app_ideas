@@ -476,12 +476,13 @@ function postCard(p) {
 
 // Text the poster adds in TikTok: one row per slide (thumbnail + text + Copy), or per time range for a video.
 function slideTexts(p) {
-  const rows = p.video ? (p.video_text || []).map(v => ({ tag: v.t, text: v.text }))
+  const isVid = !!(p.video || (p.videos && p.videos.length));  // separate clips (UGC + app demo) are a video post too
+  const rows = isVid ? (p.video_text || []).map(v => ({ tag: v.t, text: v.text }))
                        : (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text }));
   if (!rows.length) return null;
   const wrap = document.createElement("div"); wrap.className = "stext";
   const l = document.createElement("span"); l.className = "label";
-  l.textContent = p.video ? "Chữ chèn vào video" : "Chữ chèn lên từng ảnh";
+  l.textContent = isVid ? "Chữ chèn vào video" : "Chữ chèn lên từng ảnh";
   const list = document.createElement("ol"); list.className = "stext-list";
   rows.forEach((r, k) => {
     const li = document.createElement("li"); li.className = "stext-row";
