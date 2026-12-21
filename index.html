@@ -75,6 +75,9 @@
   .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .vid { width: min(240px, 70%); aspect-ratio: 9 / 16; max-width: 100%; border-radius: 10px; background: #000; display: block; }
   .parts { display: flex; gap: 10px; flex-wrap: wrap; width: 100%; flex: 1 1 100%; min-width: 0; }
+  .clip-wait { width: min(240px, 70%); aspect-ratio: 9 / 16; max-width: 100%; border-radius: 10px; border: 1.5px dashed var(--wait); background: var(--wait-bg); color: var(--wait); display: grid; place-content: center; gap: 6px; padding: 16px; text-align: center; }
+  .clip-wait b { font: 600 1rem var(--display); }
+  .clip-wait span { font-size: .78rem; }
   .part { flex: 1 1 140px; min-width: 0; max-width: 240px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; align-content: start; }
   .part .vid { width: 100%; }
   .part-label { font: 500 .78rem var(--mono); color: var(--muted, inherit); white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
@@ -409,7 +412,12 @@ function postCard(p) {
   head.append(acct, meta);
 
   const strip = document.createElement("div"); strip.className = "strip";
-  if (p.videos && p.videos.length) {
+  if (p.waiting_clip) {
+    const ph = document.createElement("div"); ph.className = "clip-wait";
+    const t1 = document.createElement("b"); t1.textContent = "Chờ clip Mint";
+    const t2 = document.createElement("span"); t2.textContent = "Clip chưa có. Chữ, caption, nhạc đã sẵn bên dưới; clip về sẽ được thêm vào đây.";
+    ph.append(t1, t2); strip.appendChild(ph);
+  } else if (p.videos && p.videos.length) {
     strip.appendChild(videoParts(p));
   } else if (p.video) {
     const v = document.createElement("video"); v.className = "vid"; v.src = p.video; v.controls = true;
@@ -438,6 +446,15 @@ function postCard(p) {
   (p.missing || []).forEach(m => { const s = document.createElement("span"); s.className = "rem rem-missing"; s.textContent = "Thiếu: " + m; reminders.appendChild(s); });
 
   const actions = document.createElement("div"); actions.className = "actions";
+  if (p.waiting_clip) {
+    const parts1 = [head, strip];
+    const st1 = slideTexts(p);
+    if (st1) parts1.push(st1);
+    parts1.push(field("Title", p.title), field("Caption", p.caption), reminders);
+    if (p.plan_req) parts1.push(planReq(p.plan_req));
+    card.append(...parts1);
+    return card;
+  }
   if (p.videos && p.videos.length) {
     // per-piece save buttons live under each player; keep only a hint here
     const hint = document.createElement("span"); hint.className = "rem";
@@ -476,7 +493,7 @@ function postCard(p) {
 
 // Text the poster adds in TikTok: one row per slide (thumbnail + text + Copy), or per time range for a video.
 function slideTexts(p) {
-  const isVid = !!(p.video || (p.videos && p.videos.length));  // separate clips (UGC + app demo) are a video post too
+  const isVid = !!(p.waiting_clip || p.video || (p.videos && p.videos.length));  // separate clips (UGC + app demo) are a video post too
   const rows = isVid ? (p.video_text || []).map(v => ({ tag: v.t, text: v.text }))
                        : (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text }));
   if (!rows.length) return null;
