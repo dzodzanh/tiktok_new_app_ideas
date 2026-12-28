@@ -1498,6 +1498,7 @@
         "thats my why not"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · F “missed you today but I remembered losing me was your decision”\nRef: Natalie 183,2K https://www.tiktok.com/@natalie.wilson5182/photo/7708578905631804702\nCaption: thats my why not @Better off app #nocontact #healingjourney #moveon",
       "missing": []
@@ -1537,6 +1538,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · K3 “day 1 of no contact finishing this when he texts me”\nRef: Natalie 91,6K https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -1576,6 +1578,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -1599,15 +1602,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB1/04/01.jpg?v=39febdd0"
       ],
-      "video": "media/2026-12-21/no-contact/VB1/04/video.mp4?v=d9428aae",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB1/04/ugc.mp4?v=3f044e65"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB1/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1631,15 +1644,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB2/05/01.jpg?v=894b0015"
       ],
-      "video": "media/2026-12-21/no-contact/VB2/05/video.mp4?v=cdf93be3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB2/05/ugc.mp4?v=d2ccb390"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB2/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1663,15 +1686,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB3/06/01.jpg?v=58b77df9"
       ],
-      "video": "media/2026-12-21/no-contact/VB3/06/video.mp4?v=00dc6bd6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB3/06/ugc.mp4?v=4dc32d94"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB3/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB3 video\nRef: siennasclosure 129,4K https://www.tiktok.com/@siennasclosure/video/7715525303564553486\nCaption: @Better off app helps me not dwell on him so much #nocontact #healing\n0–10s | i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1695,15 +1728,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB4/07/01.jpg?v=74957703"
       ],
-      "video": "media/2026-12-21/no-contact/VB4/07/video.mp4?v=867f5244",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB4/07/ugc.mp4?v=1fe8ab16"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB4/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB4 video\nRef: niaa.healing 83,2K https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10s | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1727,15 +1770,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB5/08/01.jpg?v=69e6aed4"
       ],
-      "video": "media/2026-12-21/no-contact/VB5/08/video.mp4?v=9f824706",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB5/08/ugc.mp4?v=c87ba3f4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB5/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB5 video\nRef: siennasclosure 31,3K https://www.tiktok.com/@siennasclosure/video/7714875055670332685\nCaption: at least i got @Better off app #nocontact #breakup\n0–10s | yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1759,15 +1812,25 @@
       "slides": [
         "media/2026-12-21/no-contact/VB6/09/01.jpg?v=c595262a"
       ],
-      "video": "media/2026-12-21/no-contact/VB6/09/video.mp4?v=1cb14618",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-21/no-contact/VB6/09/ugc.mp4?v=923c4a4c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-21/no-contact/VB6/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 · VB6 video\nRef: siennasclosure 20,7K https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10s | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -1807,6 +1870,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · K1 “just so you know, they always comeback”\nRef: Natalie 227,6K https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -1846,6 +1910,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · K2 “they ALWAYS comeback when you STOP chasing”\nRef: Bette 6,4K https://www.tiktok.com/@bettezqmzb7/photo/7706718735989542175\nCaption: they always ❤️‍🩹 @Better off app #relationship #comeback #breakup #love",
       "missing": []
@@ -1885,6 +1950,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · K3 “day 1 of no contact finishing this when he texts me”\nRef: Natalie 91,6K https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -1924,6 +1990,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · K4 “3 hours no contact”\nRef: krissy.single.era 3,8M https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -1963,6 +2030,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -1994,6 +2062,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · L2 “blocked him on everything. 6 months of no contact...”\nRef: Natalie 22,5K https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -2027,6 +2096,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · L “blocked him on everything. a year of no contact...”\nRef: Natalie 16,7K https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -2050,15 +2120,25 @@
       "slides": [
         "media/2026-12-22/no-contact/VB1/03/01.jpg?v=8b16ba21"
       ],
-      "video": "media/2026-12-22/no-contact/VB1/03/video.mp4?v=316f4e33",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-22/no-contact/VB1/03/ugc.mp4?v=c89c25b9"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-22/no-contact/VB1/03/app.mp4?v=b9406b8d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2082,15 +2162,25 @@
       "slides": [
         "media/2026-12-22/no-contact/VB2/01/01.jpg?v=9f3f6eae"
       ],
-      "video": "media/2026-12-22/no-contact/VB2/01/video.mp4?v=108daba6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-22/no-contact/VB2/01/ugc.mp4?v=7f44e944"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-22/no-contact/VB2/01/app.mp4?v=7f43bf51"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2130,6 +2220,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · K3 “day 1 of no contact finishing this when he texts me”\nRef: Natalie 91,6K https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -2169,6 +2260,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -2200,6 +2292,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · L2 “blocked him on everything. 6 months of no contact...”\nRef: Natalie 22,5K https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -2223,15 +2316,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB1/09/01.jpg?v=c595262a"
       ],
-      "video": "media/2026-12-23/no-contact/VB1/09/video.mp4?v=1cb14618",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB1/09/ugc.mp4?v=923c4a4c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB1/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2255,15 +2358,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB2/04/01.jpg?v=39febdd0"
       ],
-      "video": "media/2026-12-23/no-contact/VB2/04/video.mp4?v=d9428aae",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB2/04/ugc.mp4?v=3f044e65"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB2/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2287,15 +2400,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB3/05/01.jpg?v=894b0015"
       ],
-      "video": "media/2026-12-23/no-contact/VB3/05/video.mp4?v=cdf93be3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB3/05/ugc.mp4?v=d2ccb390"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB3/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB3 video\nRef: siennasclosure 129,4K https://www.tiktok.com/@siennasclosure/video/7715525303564553486\nCaption: @Better off app helps me not dwell on him so much #nocontact #healing\n0–10s | i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2319,15 +2442,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB4/06/01.jpg?v=58b77df9"
       ],
-      "video": "media/2026-12-23/no-contact/VB4/06/video.mp4?v=00dc6bd6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB4/06/ugc.mp4?v=4dc32d94"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB4/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB4 video\nRef: niaa.healing 83,2K https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10s | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2351,15 +2484,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB5/07/01.jpg?v=74957703"
       ],
-      "video": "media/2026-12-23/no-contact/VB5/07/video.mp4?v=867f5244",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB5/07/ugc.mp4?v=1fe8ab16"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB5/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB5 video\nRef: siennasclosure 31,3K https://www.tiktok.com/@siennasclosure/video/7714875055670332685\nCaption: at least i got @Better off app #nocontact #breakup\n0–10s | yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2383,15 +2526,25 @@
       "slides": [
         "media/2026-12-23/no-contact/VB6/08/01.jpg?v=69e6aed4"
       ],
-      "video": "media/2026-12-23/no-contact/VB6/08/video.mp4?v=9f824706",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-23/no-contact/VB6/08/ugc.mp4?v=c87ba3f4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-23/no-contact/VB6/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 · VB6 video\nRef: siennasclosure 20,7K https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10s | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2429,6 +2582,7 @@
         "thats my why not"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · F “missed you today but I remembered losing me was your decision”\nRef: Natalie 183,2K https://www.tiktok.com/@natalie.wilson5182/photo/7708578905631804702\nCaption: thats my why not @Better off app #nocontact #healingjourney #moveon",
       "missing": []
@@ -2468,6 +2622,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · K2 “they ALWAYS comeback when you STOP chasing”\nRef: Bette 6,4K https://www.tiktok.com/@bettezqmzb7/photo/7706718735989542175\nCaption: they always ❤️‍🩹 @Better off app #relationship #comeback #breakup #love",
       "missing": []
@@ -2507,6 +2662,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · K4 “3 hours no contact”\nRef: krissy.single.era 3,8M https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -2546,6 +2702,7 @@
         "and then this... he finally felt my absence after I got my energy back"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · K5 “1 day not texting him”\nRef: glowupkat 1,6M https://www.tiktok.com/@glowupkat/photo/7671151395948465421\nCaption: 🥰 @Better off app #nocontact #movingon #healing #detachment",
       "missing": []
@@ -2585,6 +2742,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -2616,6 +2774,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · L2 “blocked him on everything. 6 months of no contact...”\nRef: Natalie 22,5K https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -2649,6 +2808,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · L “blocked him on everything. a year of no contact...”\nRef: Natalie 16,7K https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -2672,15 +2832,25 @@
       "slides": [
         "media/2026-12-24/no-contact/VB1/02/01.jpg?v=9e9c7ac6"
       ],
-      "video": "media/2026-12-24/no-contact/VB1/02/video.mp4?v=72f32309",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-24/no-contact/VB1/02/ugc.mp4?v=55b665a4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-24/no-contact/VB1/02/app.mp4?v=a2754274"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2704,15 +2874,25 @@
       "slides": [
         "media/2026-12-24/no-contact/VB3/03/01.jpg?v=8b16ba21"
       ],
-      "video": "media/2026-12-24/no-contact/VB3/03/video.mp4?v=316f4e33",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-24/no-contact/VB3/03/ugc.mp4?v=c89c25b9"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-24/no-contact/VB3/03/app.mp4?v=b9406b8d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 · VB3 video\nRef: siennasclosure 129,4K https://www.tiktok.com/@siennasclosure/video/7715525303564553486\nCaption: @Better off app helps me not dwell on him so much #nocontact #healing\n0–10s | i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2750,6 +2930,7 @@
         "thats my why not"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · F “missed you today but I remembered losing me was your decision”\nRef: Natalie 183,2K https://www.tiktok.com/@natalie.wilson5182/photo/7708578905631804702\nCaption: thats my why not @Better off app #nocontact #healingjourney #moveon",
       "missing": []
@@ -2789,6 +2970,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · K1 “just so you know, they always comeback”\nRef: Natalie 227,6K https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -2828,6 +3010,7 @@
         "and then this... he finally felt my absence after I got my energy back"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · K5 “1 day not texting him”\nRef: glowupkat 1,6M https://www.tiktok.com/@glowupkat/photo/7671151395948465421\nCaption: 🥰 @Better off app #nocontact #movingon #healing #detachment",
       "missing": []
@@ -2851,15 +3034,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB1/08/01.jpg?v=69e6aed4"
       ],
-      "video": "media/2026-12-25/no-contact/VB1/08/video.mp4?v=9f824706",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB1/08/ugc.mp4?v=c87ba3f4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB1/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2883,15 +3076,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB2/09/01.jpg?v=c595262a"
       ],
-      "video": "media/2026-12-25/no-contact/VB2/09/video.mp4?v=1cb14618",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB2/09/ugc.mp4?v=923c4a4c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB2/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2915,15 +3118,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB3/04/01.jpg?v=39febdd0"
       ],
-      "video": "media/2026-12-25/no-contact/VB3/04/video.mp4?v=d9428aae",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB3/04/ugc.mp4?v=3f044e65"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB3/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB3 video\nRef: siennasclosure 129,4K https://www.tiktok.com/@siennasclosure/video/7715525303564553486\nCaption: @Better off app helps me not dwell on him so much #nocontact #healing\n0–10s | i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2947,15 +3160,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB4/05/01.jpg?v=894b0015"
       ],
-      "video": "media/2026-12-25/no-contact/VB4/05/video.mp4?v=cdf93be3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB4/05/ugc.mp4?v=d2ccb390"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB4/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB4 video\nRef: niaa.healing 83,2K https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10s | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -2979,15 +3202,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB5/06/01.jpg?v=58b77df9"
       ],
-      "video": "media/2026-12-25/no-contact/VB5/06/video.mp4?v=00dc6bd6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB5/06/ugc.mp4?v=4dc32d94"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB5/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB5 video\nRef: siennasclosure 31,3K https://www.tiktok.com/@siennasclosure/video/7714875055670332685\nCaption: at least i got @Better off app #nocontact #breakup\n0–10s | yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3011,15 +3244,25 @@
       "slides": [
         "media/2026-12-25/no-contact/VB6/07/01.jpg?v=74957703"
       ],
-      "video": "media/2026-12-25/no-contact/VB6/07/video.mp4?v=867f5244",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-25/no-contact/VB6/07/ugc.mp4?v=1fe8ab16"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-25/no-contact/VB6/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 · VB6 video\nRef: siennasclosure 20,7K https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10s | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3057,6 +3300,7 @@
         "thats my why not"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · F “missed you today but I remembered losing me was your decision”\nRef: Natalie 183,2K https://www.tiktok.com/@natalie.wilson5182/photo/7708578905631804702\nCaption: thats my why not @Better off app #nocontact #healingjourney #moveon",
       "missing": []
@@ -3096,6 +3340,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · K2 “they ALWAYS comeback when you STOP chasing”\nRef: Bette 6,4K https://www.tiktok.com/@bettezqmzb7/photo/7706718735989542175\nCaption: they always ❤️‍🩹 @Better off app #relationship #comeback #breakup #love",
       "missing": []
@@ -3135,6 +3380,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · K3 “day 1 of no contact finishing this when he texts me”\nRef: Natalie 91,6K https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -3174,6 +3420,7 @@
         "and then this... he finally felt my absence after I got my energy back"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · K5 “1 day not texting him”\nRef: glowupkat 1,6M https://www.tiktok.com/@glowupkat/photo/7671151395948465421\nCaption: 🥰 @Better off app #nocontact #movingon #healing #detachment",
       "missing": []
@@ -3213,6 +3460,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -3244,6 +3492,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · L2 “blocked him on everything. 6 months of no contact...”\nRef: Natalie 22,5K https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -3277,6 +3526,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · L “blocked him on everything. a year of no contact...”\nRef: Natalie 16,7K https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -3300,15 +3550,25 @@
       "slides": [
         "media/2026-12-26/no-contact/VB2/02/01.jpg?v=9e9c7ac6"
       ],
-      "video": "media/2026-12-26/no-contact/VB2/02/video.mp4?v=72f32309",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-26/no-contact/VB2/02/ugc.mp4?v=55b665a4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-26/no-contact/VB2/02/app.mp4?v=a2754274"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3332,15 +3592,25 @@
       "slides": [
         "media/2026-12-26/no-contact/VB4/01/01.jpg?v=503938eb"
       ],
-      "video": "media/2026-12-26/no-contact/VB4/01/video.mp4?v=b3bc6650",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-26/no-contact/VB4/01/ugc.mp4?v=7f44e944"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-26/no-contact/VB4/01/app.mp4?v=723171b7"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 · VB4 video\nRef: niaa.healing 83,2K https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10s | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3380,6 +3650,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · K4 “3 hours no contact”\nRef: krissy.single.era 3,8M https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -3419,6 +3690,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · K6 “5 hours no contact”\nRef: krissy.single.era 750K https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -3452,6 +3724,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · L “blocked him on everything. a year of no contact...”\nRef: Natalie 16,7K https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -3475,15 +3748,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB1/07/01.jpg?v=74957703"
       ],
-      "video": "media/2026-12-27/no-contact/VB1/07/video.mp4?v=867f5244",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB1/07/ugc.mp4?v=1fe8ab16"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB1/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "those who survived no contact, do they ever come back?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB1 video\nRef: nias.healing 135,9K https://www.tiktok.com/@nias.healing/video/7718428740862119198\nCaption: the answer is likely no so i got @Better off app #nocontact #breakup\n0–10s | those who survived no contact, do they ever come back? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3507,15 +3790,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB2/08/01.jpg?v=69e6aed4"
       ],
-      "video": "media/2026-12-27/no-contact/VB2/08/video.mp4?v=9f824706",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB2/08/ugc.mp4?v=c87ba3f4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB2/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB2 video\nRef: siennasclosure 138,8K https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10s | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3539,15 +3832,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB3/09/01.jpg?v=c595262a"
       ],
-      "video": "media/2026-12-27/no-contact/VB3/09/video.mp4?v=1cb14618",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB3/09/ugc.mp4?v=923c4a4c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB3/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB3 video\nRef: siennasclosure 129,4K https://www.tiktok.com/@siennasclosure/video/7715525303564553486\nCaption: @Better off app helps me not dwell on him so much #nocontact #healing\n0–10s | i wonder if it’s actually true that when you can’t stop thinking about someone, it means they’re thinking about you too | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3571,15 +3874,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB4/04/01.jpg?v=39febdd0"
       ],
-      "video": "media/2026-12-27/no-contact/VB4/04/video.mp4?v=d9428aae",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB4/04/ugc.mp4?v=3f044e65"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB4/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB4 video\nRef: niaa.healing 83,2K https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10s | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3603,15 +3916,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB5/05/01.jpg?v=894b0015"
       ],
-      "video": "media/2026-12-27/no-contact/VB5/05/video.mp4?v=cdf93be3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB5/05/ugc.mp4?v=d2ccb390"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB5/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB5 video\nRef: siennasclosure 31,3K https://www.tiktok.com/@siennasclosure/video/7714875055670332685\nCaption: at least i got @Better off app #nocontact #breakup\n0–10s | yeah ig you win bc my body still wakes up in the middle of the night hoping for a text that you changed your mind. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3635,15 +3958,25 @@
       "slides": [
         "media/2026-12-27/no-contact/VB6/06/01.jpg?v=58b77df9"
       ],
-      "video": "media/2026-12-27/no-contact/VB6/06/video.mp4?v=00dc6bd6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-27/no-contact/VB6/06/ugc.mp4?v=4dc32d94"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-27/no-contact/VB6/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN · VB6 video\nRef: siennasclosure 20,7K https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10s | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3943,12 +4276,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB10/09/01.jpg?v=d5d5e30b"
       ],
-      "video": "media/2026-12-28/no-contact/VB10/09/video.mp4?v=97db5b4f",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB10/09/ugc.mp4?v=41246448"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB10/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
@@ -3976,12 +4318,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB2/08/01.jpg?v=9a6991de"
       ],
-      "video": "media/2026-12-28/no-contact/VB2/08/video.mp4?v=bb0b43ec",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB2/08/ugc.mp4?v=8d8c7625"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB2/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
@@ -4009,12 +4360,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB4/04/01.jpg?v=7533e2c2"
       ],
-      "video": "media/2026-12-28/no-contact/VB4/04/video.mp4?v=fb609f32",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB4/04/ugc.mp4?v=d4bc79cb"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB4/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -4042,12 +4402,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB6/05/01.jpg?v=b02fb874"
       ],
-      "video": "media/2026-12-28/no-contact/VB6/05/video.mp4?v=d622c059",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB6/05/ugc.mp4?v=9a081c5c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB6/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -4075,12 +4444,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB7/06/01.jpg?v=d3e272dc"
       ],
-      "video": "media/2026-12-28/no-contact/VB7/06/video.mp4?v=6153de0d",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB7/06/ugc.mp4?v=c35d72b1"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB7/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
@@ -4108,12 +4486,21 @@
       "slides": [
         "media/2026-12-28/no-contact/VB8/07/01.jpg?v=f40ecb21"
       ],
-      "video": "media/2026-12-28/no-contact/VB8/07/video.mp4?v=70b49ced",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-28/no-contact/VB8/07/ugc.mp4?v=a280b272"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-28/no-contact/VB8/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
@@ -4609,12 +4996,21 @@
       "slides": [
         "media/2026-12-29/no-contact/VB4/01/01.jpg?v=d8bf72b7"
       ],
-      "video": "media/2026-12-29/no-contact/VB4/01/video.mp4?v=56c68075",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-29/no-contact/VB4/01/ugc.mp4?v=dc28acec"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-29/no-contact/VB4/01/app.mp4?v=723171b7"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -4642,12 +5038,21 @@
       "slides": [
         "media/2026-12-29/no-contact/VB6/03/01.jpg?v=ef1f6f35"
       ],
-      "video": "media/2026-12-29/no-contact/VB6/03/video.mp4?v=80c5654c",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-29/no-contact/VB6/03/ugc.mp4?v=9040ae71"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-29/no-contact/VB6/03/app.mp4?v=b9406b8d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -4988,12 +5393,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB10/08/01.jpg?v=64881236"
       ],
-      "video": "media/2026-12-30/no-contact/VB10/08/video.mp4?v=b48161ff",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB10/08/ugc.mp4?v=e2965e9e"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB10/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
@@ -5021,12 +5435,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB2/07/01.jpg?v=7a427c21"
       ],
-      "video": "media/2026-12-30/no-contact/VB2/07/video.mp4?v=0b4213f3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB2/07/ugc.mp4?v=b8ba4036"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB2/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
@@ -5054,12 +5477,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB4/09/01.jpg?v=628df33d"
       ],
-      "video": "media/2026-12-30/no-contact/VB4/09/video.mp4?v=3efea563",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB4/09/ugc.mp4?v=1eda2fbf"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB4/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -5087,12 +5519,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB6/04/01.jpg?v=f71764d2"
       ],
-      "video": "media/2026-12-30/no-contact/VB6/04/video.mp4?v=3bd613af",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB6/04/ugc.mp4?v=fb7f706a"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB6/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -5120,12 +5561,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB7/05/01.jpg?v=f935087d"
       ],
-      "video": "media/2026-12-30/no-contact/VB7/05/video.mp4?v=f05573ba",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB7/05/ugc.mp4?v=cff31925"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB7/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
@@ -5153,12 +5603,21 @@
       "slides": [
         "media/2026-12-30/no-contact/VB8/06/01.jpg?v=28233a4d"
       ],
-      "video": "media/2026-12-30/no-contact/VB8/06/video.mp4?v=50c9c05c",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-30/no-contact/VB8/06/ugc.mp4?v=c7cbf2cf"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-30/no-contact/VB8/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
@@ -5658,12 +6117,21 @@
       "slides": [
         "media/2026-12-31/no-contact/VB4/02/01.jpg?v=76ff2d53"
       ],
-      "video": "media/2026-12-31/no-contact/VB4/02/video.mp4?v=45ad50cb",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-31/no-contact/VB4/02/ugc.mp4?v=81d74895"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-31/no-contact/VB4/02/app.mp4?v=a2754274"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -5691,12 +6159,21 @@
       "slides": [
         "media/2026-12-31/no-contact/VB8/03/01.jpg?v=a84e8229"
       ],
-      "video": "media/2026-12-31/no-contact/VB8/03/video.mp4?v=88996a3a",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2026-12-31/no-contact/VB8/03/ugc.mp4?v=d6618622"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2026-12-31/no-contact/VB8/03/app.mp4?v=b9406b8d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
@@ -6001,12 +6478,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB10/07/01.jpg?v=fe6344be"
       ],
-      "video": "media/2027-01-01/no-contact/VB10/07/video.mp4?v=867f5244",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB10/07/ugc.mp4?v=1fe8ab16"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB10/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
@@ -6034,12 +6520,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB2/06/01.jpg?v=96083a3c"
       ],
-      "video": "media/2027-01-01/no-contact/VB2/06/video.mp4?v=00dc6bd6",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB2/06/ugc.mp4?v=4dc32d94"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB2/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
@@ -6067,12 +6562,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB4/08/01.jpg?v=ffc41e83"
       ],
-      "video": "media/2027-01-01/no-contact/VB4/08/video.mp4?v=19c0e482",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB4/08/ugc.mp4?v=c87ba3f4"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB4/08/app.mp4?v=6da962ed"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -6100,12 +6604,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB6/09/01.jpg?v=b010bb14"
       ],
-      "video": "media/2027-01-01/no-contact/VB6/09/video.mp4?v=1cb14618",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB6/09/ugc.mp4?v=923c4a4c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB6/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -6133,12 +6646,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB7/04/01.jpg?v=9a1696ce"
       ],
-      "video": "media/2027-01-01/no-contact/VB7/04/video.mp4?v=f3b60551",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB7/04/ugc.mp4?v=65748018"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB7/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
@@ -6166,12 +6688,21 @@
       "slides": [
         "media/2027-01-01/no-contact/VB8/05/01.jpg?v=71b736fa"
       ],
-      "video": "media/2027-01-01/no-contact/VB8/05/video.mp4?v=cdf93be3",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-01/no-contact/VB8/05/ugc.mp4?v=d2ccb390"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-01/no-contact/VB8/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
@@ -6675,12 +7206,21 @@
       "slides": [
         "media/2027-01-02/no-contact/VB6/01/01.jpg?v=f0343d87"
       ],
-      "video": "media/2027-01-02/no-contact/VB6/01/video.mp4?v=5fbe5b1c",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-02/no-contact/VB6/01/ugc.mp4?v=ffe1f911"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-02/no-contact/VB6/01/app.mp4?v=7f43bf51"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -6708,12 +7248,21 @@
       "slides": [
         "media/2027-01-02/no-contact/VB7/02/01.jpg?v=09d2b0ce"
       ],
-      "video": "media/2027-01-02/no-contact/VB7/02/video.mp4?v=5cd32691",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-02/no-contact/VB7/02/ugc.mp4?v=ecfff51b"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-02/no-contact/VB7/02/app.mp4?v=a2754274"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
@@ -7174,12 +7723,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB10/06/01.jpg?v=5a1cb3b4"
       ],
-      "video": "media/2027-01-03/no-contact/VB10/06/video.mp4?v=6153de0d",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB10/06/ugc.mp4?v=c35d72b1"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB10/06/app.mp4?v=1e9c5047"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
@@ -7207,12 +7765,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB2/05/01.jpg?v=35a17a75"
       ],
-      "video": "media/2027-01-03/no-contact/VB2/05/video.mp4?v=d622c059",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB2/05/ugc.mp4?v=9a081c5c"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB2/05/app.mp4?v=22d06ab2"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
@@ -7240,12 +7807,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB4/07/01.jpg?v=f38969db"
       ],
-      "video": "media/2027-01-03/no-contact/VB4/07/video.mp4?v=70b49ced",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB4/07/ugc.mp4?v=a280b272"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB4/07/app.mp4?v=b500a00f"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
@@ -7273,12 +7849,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB6/08/01.jpg?v=fc1fbe09"
       ],
-      "video": "media/2027-01-03/no-contact/VB6/08/video.mp4?v=bb0b43ec",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB6/08/ugc.mp4?v=8d8c7625"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB6/08/app.mp4?v=a6093d0d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
@@ -7306,12 +7891,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB7/09/01.jpg?v=e54467e7"
       ],
-      "video": "media/2027-01-03/no-contact/VB7/09/video.mp4?v=97db5b4f",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB7/09/ugc.mp4?v=41246448"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB7/09/app.mp4?v=61d51a59"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
@@ -7339,12 +7933,21 @@
       "slides": [
         "media/2027-01-03/no-contact/VB8/04/01.jpg?v=098d2c81"
       ],
-      "video": "media/2027-01-03/no-contact/VB8/04/video.mp4?v=d9428aae",
-      "videos": [],
+      "video": "",
+      "videos": [
+        {
+          "label": "Video UGC",
+          "src": "media/2027-01-03/no-contact/VB8/04/ugc.mp4?v=3f044e65"
+        },
+        {
+          "label": "Video demo app",
+          "src": "media/2027-01-03/no-contact/VB8/04/app.mp4?v=2737dd9d"
+        }
+      ],
       "slide_text": [],
       "video_text": [
         {
-          "t": "0–5s",
+          "t": "UGC",
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
@@ -7609,5 +8212,5 @@
       ]
     }
   ],
-  "generated": "2026-12-28T19:06:40"
+  "generated": "2026-12-28T19:21:19"
 }
