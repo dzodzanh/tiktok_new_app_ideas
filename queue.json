@@ -3678,11 +3678,15 @@
           "text": "love"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "Issue 14",
+        "open_text": "love",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T2 28/12 · Letter · Video · Maya · N1\n\nHook: Sometimes all you need is your long distance best friend!\nDemo: Issue 14\nCaption: she’s the first person i tell everything 🤍\n#longdistancebestfriend #bestfriend #bsf #longdistancefriendship #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: love\nFile demo: shared/winletter/content-w53/demo/A1-1228-Issue14-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-28__letter-loop__video__02-chloe",
@@ -3714,11 +3718,15 @@
           "text": "so we do this now"
         }
       ],
+      "film": {
+        "emotion": "Buồn",
+        "letter": "Issue 12",
+        "open_text": "so we do this now",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T2 28/12 · Letter · Video · Chloe · N4\n\nHook: how it feels having a horrible week but the only person you want is across the country\nDemo: Issue 12\nCaption: she’s always the first call\n#longdistancebestfriend #imissmybestfriend #bsf #longdistance #fyp\nSound: plan không ghi\nCảm xúc UGC: Buồn\nText khi mở app: so we do this now\nFile demo: shared/winletter/content-w53/demo/A2-1228-Issue12-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Buồn"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-28__letter-loop__video__03-sophie",
@@ -3750,11 +3758,15 @@
           "text": "i need this"
         }
       ],
+      "film": {
+        "emotion": "Xúc động",
+        "letter": "Issue 6",
+        "open_text": "i need this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T2 28/12 · Letter · Video · Sophie · N5\n\nHook: When my best friend lives across the country but I still make sure she feels included in my life\nDemo: Issue 6\nCaption: distance is not an excuse\n#longdistancebestfriend #bestfriend #longdistancefriendship #bsf #fyp\nSound: plan không ghi\nCảm xúc UGC: Xúc động\nText khi mở app: i need this\nFile demo: shared/winletter/content-w53/demo/A3-1228-Issue6-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Xúc động"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-28__letter-loop__video__04-diane",
@@ -3786,11 +3798,15 @@
           "text": "I love this"
         }
       ],
+      "film": {
+        "emotion": "Vui, bất ngờ",
+        "letter": "M1",
+        "open_text": "I love this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T2 28/12 · Letter · Video · Diane · N12\n\nHook: When you’re visiting your old college and your bestie you haven’t seen in 30 years walks in.\nDemo: M1\nCaption: Some friendships pick up right where they left off.\n#collegefriends #lifelongfriends #friendsover50 #oldfriends #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui, bất ngờ\nText khi mở app: I love this\nFile demo: shared/winletter/content-w53/demo/A4-1228-M1-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui, bất ngờ"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-28__no-contact__K1__02",
@@ -3827,6 +3843,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · K1 “just so you know, they always comeback” (6 slide)\nRef: Natalie 227,6K · Sound: original sound · ❀ https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: just so you know @Better off app #comeback #love #nocontact #relationship",
       "missing": []
@@ -3866,6 +3883,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · K4 “3 hours no contact” (6 slide)\nRef: krissy.single.era 3,8M · Sound: original sound · dqisy15 https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -3901,6 +3919,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -3933,6 +3952,7 @@
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB10 video “breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together”\nRef: niaa.healing 9,7K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing\nCaption: rebuilding my routine with @Better off app #breakup #nocontact\n0–10 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3965,6 +3985,7 @@
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB2 video “guys be so honest. if a guy misses you during no contact, does he reach out?”\nRef: siennasclosure 138,8K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10 | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -3997,6 +4018,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4029,6 +4051,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4061,6 +4084,7 @@
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB7 video “it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore”\nRef: nias.healing 7,8K · Sound: sound gốc của post ref https://www.tiktok.com/@nias.healing\nCaption: so now i update @Better off app instead #nocontact #breakup\n0–10 | it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4093,6 +4117,7 @@
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T2 28/12 · VB8 video “serious question: how long does it take your nervous system to heal after you go no contact...”\nRef: siennasclosure 5,6K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure\nCaption: counting every day on @Better off app #nocontact #healing\n0–10 | serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4120,6 +4145,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -4150,6 +4176,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -4183,11 +4210,15 @@
           "text": "accidentally pulled up on my bestie crying at a stop light 😭"
         }
       ],
+      "film": {
+        "emotion": "Khóc rồi cười (đang lái xe)",
+        "letter": "Issue 5",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T3 29/12 · Letter · Video lái xe · Maya · N10\n\nHook: accidentally pulled up on my bestie crying at a stop light 😭\nDemo: Issue 5\nCaption: the stop light always gets me\n#imissmybestfriend #longdistancebestfriend #bsf #relatable #fyp\nSound: plan không ghi\nCảm xúc UGC: Khóc rồi cười (đang lái xe)\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A1-1229-Issue5-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Khóc rồi cười (đang lái xe)"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-29__letter-loop__video__02-chloe",
@@ -4215,11 +4246,15 @@
           "text": "Girlhood is crying in your car after spending the weekend with your best friend, realizing that you no longer live down the block from each other"
         }
       ],
+      "film": {
+        "emotion": "Khóc (đang lái xe)",
+        "letter": "Issue 3",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T3 29/12 · Letter · Video lái xe · Chloe · N11\n\nHook: Girlhood is crying in your car after spending the weekend with your best friend, realizing that you no longer live down the block from each other\nDemo: Issue 3\nCaption: the drive home is the worst part\n#girlhood #longdistancebestfriend #bsf #imissmybestfriend #fyp\nSound: plan không ghi\nCảm xúc UGC: Khóc (đang lái xe)\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A2-1229-Issue3-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Khóc (đang lái xe)"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-29__letter-loop__video__03-sophie",
@@ -4247,11 +4282,15 @@
           "text": "a day in the life of a girl whose best friends all moved away"
         }
       ],
+      "film": {
+        "emotion": "Buồn (đang lái xe)",
+        "letter": "Issue 9",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T3 29/12 · Letter · Video lái xe · Sophie · V11\n\nHook: a day in the life of a girl whose best friends all moved away\nDemo: Issue 9\nCaption: the car is where it all comes out\n#imissmybestfriend #longdistancefriendship #bsf #relatable #fyp\nSound: plan không ghi\nCảm xúc UGC: Buồn (đang lái xe)\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A3-1229-Issue9-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Buồn (đang lái xe)"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-29__letter-loop__video__04-diane",
@@ -4279,11 +4318,15 @@
           "text": "Driving home from my college roommate’s house, and I already miss her."
         }
       ],
+      "film": {
+        "emotion": "Xúc động (đang lái xe)",
+        "letter": "M5",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T3 29/12 · Letter · Video lái xe · Diane · A4\n\nHook: Driving home from my college roommate’s house, and I already miss her.\nDemo: M5\nCaption: The drive home is always the quietest.\n#collegefriends #lifelongfriends #friendsover50 #missingyou #fyp\nSound: plan không ghi\nCảm xúc UGC: Xúc động (đang lái xe)\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A4-1229-M5-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Xúc động (đang lái xe)"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-29__no-contact__K1__05",
@@ -4302,12 +4345,12 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7691825425097575199",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K1/05/01.jpg?v=b92c39d7",
-        "media/2026-12-29/no-contact/K1/05/02.jpg?v=bdf84e97",
-        "media/2026-12-29/no-contact/K1/05/03.jpg?v=0c74828d",
-        "media/2026-12-29/no-contact/K1/05/04.jpg?v=be552199",
-        "media/2026-12-29/no-contact/K1/05/05.jpg?v=c853368c",
-        "media/2026-12-29/no-contact/K1/05/06.jpg?v=f40f6b3b"
+        "media/2026-12-29/no-contact/K1/05/01.jpg?v=c901ad5f",
+        "media/2026-12-29/no-contact/K1/05/02.jpg?v=c521e4be",
+        "media/2026-12-29/no-contact/K1/05/03.jpg?v=8e94f955",
+        "media/2026-12-29/no-contact/K1/05/04.jpg?v=0d3f23d7",
+        "media/2026-12-29/no-contact/K1/05/05.jpg?v=428aa007",
+        "media/2026-12-29/no-contact/K1/05/06.jpg?v=18176385"
       ],
       "video": "",
       "videos": [],
@@ -4320,6 +4363,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K1 “just so you know, they always comeback” (6 slide)\nRef: Natalie 227,6K · Sound: original sound · ❀ https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -4341,12 +4385,12 @@
       "music_url": "https://www.tiktok.com/music/Deep-6709436570857900034",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K3/09/01.jpg?v=278dd1b8",
-        "media/2026-12-29/no-contact/K3/09/02.jpg?v=2b4fd1c9",
-        "media/2026-12-29/no-contact/K3/09/03.jpg?v=c190692a",
-        "media/2026-12-29/no-contact/K3/09/04.jpg?v=f85df014",
-        "media/2026-12-29/no-contact/K3/09/05.jpg?v=378dd9c7",
-        "media/2026-12-29/no-contact/K3/09/06.jpg?v=652a8cf8"
+        "media/2026-12-29/no-contact/K3/09/01.jpg?v=2d94904e",
+        "media/2026-12-29/no-contact/K3/09/02.jpg?v=d57ee147",
+        "media/2026-12-29/no-contact/K3/09/03.jpg?v=e94b6bf9",
+        "media/2026-12-29/no-contact/K3/09/04.jpg?v=010975b9",
+        "media/2026-12-29/no-contact/K3/09/05.jpg?v=91871fd7",
+        "media/2026-12-29/no-contact/K3/09/06.jpg?v=edd10ee7"
       ],
       "video": "",
       "videos": [],
@@ -4359,6 +4403,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K3 “day 1 of no contact finishing this when he texts me” (6 slide)\nRef: Natalie 91,6K · Sound: Deep · Peter Sandberg https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -4380,12 +4425,12 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7629435756381686541",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K4/02/01.jpg?v=dffb9177",
-        "media/2026-12-29/no-contact/K4/02/02.jpg?v=4d68f53f",
-        "media/2026-12-29/no-contact/K4/02/03.jpg?v=386ce1a4",
-        "media/2026-12-29/no-contact/K4/02/04.jpg?v=33f9223d",
-        "media/2026-12-29/no-contact/K4/02/05.jpg?v=6ea6823b",
-        "media/2026-12-29/no-contact/K4/02/06.jpg?v=3dcc54aa"
+        "media/2026-12-29/no-contact/K4/02/01.jpg?v=8aef2061",
+        "media/2026-12-29/no-contact/K4/02/02.jpg?v=5db083c8",
+        "media/2026-12-29/no-contact/K4/02/03.jpg?v=3661060e",
+        "media/2026-12-29/no-contact/K4/02/04.jpg?v=6c566e50",
+        "media/2026-12-29/no-contact/K4/02/05.jpg?v=4c75c897",
+        "media/2026-12-29/no-contact/K4/02/06.jpg?v=7aa5ef6c"
       ],
       "video": "",
       "videos": [],
@@ -4398,6 +4443,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K4 “3 hours no contact” (6 slide)\nRef: krissy.single.era 3,8M · Sound: original sound · dqisy15 https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -4419,12 +4465,12 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7680822981849385742",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K6/06/01.jpg?v=1d5505f3",
-        "media/2026-12-29/no-contact/K6/06/02.jpg?v=f11d2c1a",
-        "media/2026-12-29/no-contact/K6/06/03.jpg?v=3140305b",
-        "media/2026-12-29/no-contact/K6/06/04.jpg?v=a9d0dca2",
-        "media/2026-12-29/no-contact/K6/06/05.jpg?v=9684afe5",
-        "media/2026-12-29/no-contact/K6/06/06.jpg?v=800cce57"
+        "media/2026-12-29/no-contact/K6/06/01.jpg?v=845d6555",
+        "media/2026-12-29/no-contact/K6/06/02.jpg?v=a5bc8088",
+        "media/2026-12-29/no-contact/K6/06/03.jpg?v=d612ffe1",
+        "media/2026-12-29/no-contact/K6/06/04.jpg?v=82983b1b",
+        "media/2026-12-29/no-contact/K6/06/05.jpg?v=888b1515",
+        "media/2026-12-29/no-contact/K6/06/06.jpg?v=55affcbf"
       ],
       "video": "",
       "videos": [],
@@ -4437,6 +4483,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K6 “5 hours no contact” (6 slide)\nRef: krissy.single.era 750K · Sound: original sound · jae https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -4458,10 +4505,10 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7549521904802712342",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K7/04/01.jpg?v=7dba8919",
-        "media/2026-12-29/no-contact/K7/04/02.jpg?v=2ce5bebf",
-        "media/2026-12-29/no-contact/K7/04/03.jpg?v=641f1bd2",
-        "media/2026-12-29/no-contact/K7/04/04.jpg?v=57f0c064"
+        "media/2026-12-29/no-contact/K7/04/01.jpg?v=3a689898",
+        "media/2026-12-29/no-contact/K7/04/02.jpg?v=45420303",
+        "media/2026-12-29/no-contact/K7/04/03.jpg?v=c69a1b6b",
+        "media/2026-12-29/no-contact/K7/04/04.jpg?v=eb392c82"
       ],
       "video": "",
       "videos": [],
@@ -4472,6 +4519,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -4493,8 +4541,8 @@
       "music_url": "https://www.tiktok.com/music/to-that-one-person-7067009326149372719",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/K8/08/01.jpg?v=193f1534",
-        "media/2026-12-29/no-contact/K8/08/02.jpg?v=ac547733"
+        "media/2026-12-29/no-contact/K8/08/01.jpg?v=f6817f53",
+        "media/2026-12-29/no-contact/K8/08/02.jpg?v=e309c4c8"
       ],
       "video": "",
       "videos": [],
@@ -4503,6 +4551,7 @@
         "should i reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · K8 “Girls, can we normalize that sending a text like this after 7 months...” (2 slide)\nRef: Bette 36,9K · Sound: sound gốc của post ref https://www.tiktok.com/@bettezqmzb7/photo/7683338415806352671\nCaption: never @Better off app #nocontact #comeback #relationship",
       "missing": []
@@ -4524,9 +4573,9 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7679931018547071774",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/L/07/01.jpg?v=e028a2ef",
-        "media/2026-12-29/no-contact/L/07/02.jpg?v=9281346b",
-        "media/2026-12-29/no-contact/L/07/03.jpg?v=3226e15a"
+        "media/2026-12-29/no-contact/L/07/01.jpg?v=6cbf0e42",
+        "media/2026-12-29/no-contact/L/07/02.jpg?v=630cf08b",
+        "media/2026-12-29/no-contact/L/07/03.jpg?v=37c5450d"
       ],
       "video": "",
       "videos": [],
@@ -4536,6 +4585,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · L “blocked him on everything. a year of no contact...” (3 slide)\nRef: Natalie 16,7K · Sound: original sound · dumbeblonde12.0 https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -4557,7 +4607,7 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7617133104947464962",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/VB4/01/01.jpg?v=ec3dd4d4"
+        "media/2026-12-29/no-contact/VB4/01/01.jpg?v=d8bf72b7"
       ],
       "video": "media/2026-12-29/no-contact/VB4/01/video.mp4?v=56c68075",
       "videos": [],
@@ -4568,6 +4618,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4589,7 +4640,7 @@
       "music_url": "https://www.tiktok.com/music/When-I-Close-My-Eyes-7545933661574286102",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/VB6/03/01.jpg?v=9258482b"
+        "media/2026-12-29/no-contact/VB6/03/01.jpg?v=ef1f6f35"
       ],
       "video": "media/2026-12-29/no-contact/VB6/03/video.mp4?v=80c5654c",
       "videos": [],
@@ -4600,6 +4651,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T3 29/12 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4621,18 +4673,123 @@
       "music_url": "",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-29/no-contact/text-story/02-3-days/01.jpg?v=6246c4e7"
+        "media/2026-12-29/no-contact/text-story/02-3-days/01.jpg?v=4b69d9ce"
       ],
       "video": "media/2026-12-29/no-contact/text-story/02-3-days/video.mp4?v=e820c52e",
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
         "title",
         "caption"
       ]
+    },
+    {
+      "key": "2026-12-30__letter-loop__slide__01-maya",
+      "date": "2026-12-30",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "01-maya",
+      "variant": "",
+      "accounts": [
+        "Maya"
+      ],
+      "title": "weird habits that keep my long distance friendships alive",
+      "caption": "save this for your long distance girls\n#longdistancefriendship #friendshiphabits #colorhunt #bestfriend #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC selfie, thả lỏng",
+        "letter": "Màn lật bài, Màn Color hunt",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC selfie, thả lỏng",
+            "text": "weird habits that keep my long distance friendships alive"
+          },
+          {
+            "image": "Ảnh đồ vật: điện thoại và tai nghe trên bàn",
+            "text": "i send a voice memo on my walk home instead of “we should catch up”. 2 minutes. that’s it."
+          },
+          {
+            "image": "Demo Màn lật bài (CW1)",
+            "text": "every monday we each get a color and hunt it all week. sounds silly. best part of my week."
+          },
+          {
+            "image": "Ảnh đồ vật: lịch có khoanh ngày",
+            "text": "i never say goodbye without the next visit on the calendar."
+          },
+          {
+            "image": "Demo Màn Color hunt",
+            "text": "on sunday i finally see her whole week. not just the highlights."
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "T4 30/12 · Color hunt · Slide tips · Maya · V91\n\nHook: weird habits that keep my long distance friendships alive\nDemo: Màn lật bài, Màn Color hunt\nCaption: save this for your long distance girls\n#longdistancefriendship #friendshiphabits #colorhunt #bestfriend #fyp\nSound: plan không ghi\nMàn 1 · UGC selfie, thả lỏng · text: weird habits that keep my long distance friendships alive\nMàn 2 · Ảnh đồ vật: điện thoại và tai nghe trên bàn · text: i send a voice memo on my walk home instead of “we should catch up”. 2 minutes. that’s it.\nMàn 3 · Demo Màn lật bài (CW1) · text: every monday we each get a color and hunt it all week. sounds silly. best part of my week.\nMàn 4 · Ảnh đồ vật: lịch có khoanh ngày · text: i never say goodbye without the next visit on the calendar.\nMàn 5 · Demo Màn Color hunt · text: on sunday i finally see her whole week. not just the highlights.",
+      "missing": []
+    },
+    {
+      "key": "2026-12-30__letter-loop__slide__02-chloe",
+      "date": "2026-12-30",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "02-chloe",
+      "variant": "",
+      "accounts": [
+        "Chloe"
+      ],
+      "title": "habits i quietly built to stay close to my friends who moved away",
+      "caption": "the boring stuff is the friendship\n#longdistancefriendship #friendshiphabits #colorhunt #postgrad #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC selfie, nhẹ nhàng",
+        "letter": "Màn lật bài, Màn Color hunt",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC selfie, nhẹ nhàng",
+            "text": "habits i quietly built to stay close to my friends who moved away"
+          },
+          {
+            "image": "Ảnh đồ vật: cốc cà phê và điện thoại",
+            "text": "i call one friend every sunday while my coffee brews. no plans, no agenda."
+          },
+          {
+            "image": "Ảnh đồ vật: hộp cơm trưa trên bàn làm việc",
+            "text": "i send the boring stuff. lunch, my commute, a weird dog. the boring stuff is the friendship."
+          },
+          {
+            "image": "Demo Màn lật bài (CW3)",
+            "text": "we each get a color every week and hunt it. it gives us something to talk about besides “how are you”."
+          },
+          {
+            "image": "Demo Màn Color hunt",
+            "text": "sunday we see everyone’s week side by side. try it for one week."
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "T4 30/12 · Color hunt · Slide tips · Chloe · V51\n\nHook: habits i quietly built to stay close to my friends who moved away\nDemo: Màn lật bài, Màn Color hunt\nCaption: the boring stuff is the friendship\n#longdistancefriendship #friendshiphabits #colorhunt #postgrad #fyp\nSound: plan không ghi\nMàn 1 · UGC selfie, nhẹ nhàng · text: habits i quietly built to stay close to my friends who moved away\nMàn 2 · Ảnh đồ vật: cốc cà phê và điện thoại · text: i call one friend every sunday while my coffee brews. no plans, no agenda.\nMàn 3 · Ảnh đồ vật: hộp cơm trưa trên bàn làm việc · text: i send the boring stuff. lunch, my commute, a weird dog. the boring stuff is the friendship.\nMàn 4 · Demo Màn lật bài (CW3) · text: we each get a color every week and hunt it. it gives us something to talk about besides “how are you”.\nMàn 5 · Demo Màn Color hunt · text: sunday we see everyone’s week side by side. try it for one week.",
+      "missing": []
     },
     {
       "key": "2026-12-30__letter-loop__slide__03-sophie",
@@ -4661,6 +4818,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · Color hunt · Slide tips · Sophie · V91\n\nHook: small things i do so my long distance best friend never feels far\nDemo: Màn lật bài, Màn Color hunt\nCaption: send this to her 🤍\n#longdistancebestfriend #friendshiphabits #colorhunt #bestfriend #fyp\nSound: plan không ghi\nMàn 1 · UGC selfie, cười nhẹ · text: small things i do so my long distance best friend never feels far\nMàn 2 · Ảnh đồ vật: đường phố buổi tối, tai nghe · text: i call her on my walk home. she’s basically walking with me.\nMàn 3 · Ảnh đồ vật: bưu thiếp và phong bì · text: i mail her something random once a month. a postcard, a sticker, anything.\nMàn 4 · Demo Màn lật bài (CW2) · text: every week we get a color and hunt it in our own cities.\nMàn 5 · Demo Màn Color hunt · text: then on sunday i get her whole week in one place.",
       "missing": []
@@ -4692,6 +4850,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · Color hunt · Slide tips · Diane · V51\n\nHook: Small habits that keep my college friendships alive.\nDemo: Màn lật bài, Màn issue\nCaption: The color hunt was my daughter’s idea.\n#collegefriends #colorhunt #friendsover50 #lifelongfriends #fyp\nSound: plan không ghi\nMàn 1 · UGC selfie, ấm áp · text: Small habits that keep my college friendships alive.\nMàn 2 · Ảnh đồ vật: tách trà và điện thoại · text: I call one of the girls on the first of every month. Same time, every time.\nMàn 3 · Ảnh đồ vật: thiệp viết tay · text: I still mail real birthday cards. Late ones count too.\nMàn 4 · Demo Màn lật bài (CW4) · text: My daughter taught me her color hunt. Now we all do it.\nMàn 5 · Demo Màn issue (M4) · text: And every Sunday, a letter from all of us arrives.",
       "missing": []
@@ -4731,6 +4890,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · K4 “3 hours no contact” (6 slide)\nRef: krissy.single.era 3,8M · Sound: original sound · dqisy15 https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -4752,12 +4912,12 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7680822981849385742",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-30/no-contact/K6/03/01.jpg?v=b8a13c4b",
-        "media/2026-12-30/no-contact/K6/03/02.jpg?v=ec89c530",
-        "media/2026-12-30/no-contact/K6/03/03.jpg?v=57892674",
-        "media/2026-12-30/no-contact/K6/03/04.jpg?v=37afd5d7",
-        "media/2026-12-30/no-contact/K6/03/05.jpg?v=ca968130",
-        "media/2026-12-30/no-contact/K6/03/06.jpg?v=5201c654"
+        "media/2026-12-30/no-contact/K6/03/01.jpg?v=098e7dfa",
+        "media/2026-12-30/no-contact/K6/03/02.jpg?v=6ec6e7e1",
+        "media/2026-12-30/no-contact/K6/03/03.jpg?v=580f9831",
+        "media/2026-12-30/no-contact/K6/03/04.jpg?v=43fa7d7d",
+        "media/2026-12-30/no-contact/K6/03/05.jpg?v=ca074206",
+        "media/2026-12-30/no-contact/K6/03/06.jpg?v=ce58197b"
       ],
       "video": "",
       "videos": [],
@@ -4770,6 +4930,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · K6 “5 hours no contact” (6 slide)\nRef: krissy.single.era 750K · Sound: original sound · jae https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -4791,9 +4952,9 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7679931018547071774",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-30/no-contact/L/02/01.jpg?v=8b5946e3",
-        "media/2026-12-30/no-contact/L/02/02.jpg?v=b9194aaa",
-        "media/2026-12-30/no-contact/L/02/03.jpg?v=fd41148d"
+        "media/2026-12-30/no-contact/L/02/01.jpg?v=384518e7",
+        "media/2026-12-30/no-contact/L/02/02.jpg?v=071b8548",
+        "media/2026-12-30/no-contact/L/02/03.jpg?v=2962f5a8"
       ],
       "video": "",
       "videos": [],
@@ -4803,6 +4964,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · L “blocked him on everything. a year of no contact...” (3 slide)\nRef: Natalie 16,7K · Sound: original sound · dumbeblonde12.0 https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -4835,6 +4997,7 @@
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB10 video “breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together”\nRef: niaa.healing 9,7K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing\nCaption: rebuilding my routine with @Better off app #breakup #nocontact\n0–10 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4867,6 +5030,7 @@
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB2 video “guys be so honest. if a guy misses you during no contact, does he reach out?”\nRef: siennasclosure 138,8K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10 | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4899,6 +5063,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4931,6 +5096,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4963,6 +5129,7 @@
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB7 video “it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore”\nRef: nias.healing 7,8K · Sound: sound gốc của post ref https://www.tiktok.com/@nias.healing\nCaption: so now i update @Better off app instead #nocontact #breakup\n0–10 | it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -4995,6 +5162,7 @@
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T4 30/12 · VB8 video “serious question: how long does it take your nervous system to heal after you go no contact...”\nRef: siennasclosure 5,6K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure\nCaption: counting every day on @Better off app #nocontact #healing\n0–10 | serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5022,6 +5190,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -5052,6 +5221,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -5085,11 +5255,15 @@
           "text": "We won’t be together to say “Merry Christmas” and “Happy New Year” in person. But when the clock strikes midnight, your name will be on my mind and in my heart."
         }
       ],
+      "film": {
+        "emotion": "Xúc động",
+        "letter": "Issue 2",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T5 31/12 · Letter · Video · Maya · N6\n\nHook: We won’t be together to say “Merry Christmas” and “Happy New Year” in person. But when the clock strikes midnight, your name will be on my mind and in my heart.\nDemo: Issue 2\nCaption: first letter of 2027 is already started 🥂\n#newyearseve #longdistancefriendship #bestfriend #missyou #fyp\nSound: plan không ghi\nCảm xúc UGC: Xúc động\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A1-1231-Issue2-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Xúc động"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-31__letter-loop__video__02-chloe",
@@ -5121,11 +5295,15 @@
           "text": "this is ours"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "Issue 13",
+        "open_text": "this is ours",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T5 31/12 · Letter · Video · Chloe · V48\n\nHook: your sign to start 2027 with a letter from your friends every sunday\nDemo: Issue 13\nCaption: new year, same girls, every sunday\n#newyear2027 #friendgroup #longdistancefriendship #sundayletter #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: this is ours\nFile demo: shared/winletter/content-w53/demo/A2-1231-Issue13-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-31__letter-loop__video__03-sophie",
@@ -5157,11 +5335,15 @@
           "text": "starting now"
         }
       ],
+      "film": {
+        "emotion": "Suy tư",
+        "letter": "Issue 1",
+        "open_text": "starting now",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T5 31/12 · Letter · Video · Sophie · V42\n\nHook: if i could redo this year, i’d start writing to my friends every sunday sooner\nDemo: Issue 1\nCaption: starting now, not “soon”\n#newyearseve #friendgroup #longdistancefriendship #sundayletter #fyp\nSound: plan không ghi\nCảm xúc UGC: Suy tư\nText khi mở app: starting now\nFile demo: shared/winletter/content-w53/demo/A3-1231-Issue1-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Suy tư"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-31__letter-loop__video__04-diane",
@@ -5193,11 +5375,15 @@
           "text": "I love this"
         }
       ],
+      "film": {
+        "emotion": "Ấm áp",
+        "letter": "M3",
+        "open_text": "I love this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T5 31/12 · Letter · Video · Diane · A4\n\nHook: Another New Year’s Eve, and the girls from college still write to me every Sunday.\nDemo: M3\nCaption: Happy New Year to my girls.\n#newyearseve #collegefriends #friendsover50 #lifelongfriends #fyp\nSound: plan không ghi\nCảm xúc UGC: Ấm áp\nText khi mở app: I love this\nFile demo: shared/winletter/content-w53/demo/A4-1231-M3-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Ấm áp"
-      ]
+      "missing": []
     },
     {
       "key": "2026-12-31__no-contact__K1__07",
@@ -5234,6 +5420,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · K1 “just so you know, they always comeback” (6 slide)\nRef: Natalie 227,6K · Sound: original sound · ❀ https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -5273,6 +5460,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · K4 “3 hours no contact” (6 slide)\nRef: krissy.single.era 3,8M · Sound: original sound · dqisy15 https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -5294,12 +5482,12 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7680822981849385742",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-31/no-contact/K6/05/01.jpg?v=d9c4d1d7",
-        "media/2026-12-31/no-contact/K6/05/02.jpg?v=066be9d0",
-        "media/2026-12-31/no-contact/K6/05/03.jpg?v=baffcf44",
-        "media/2026-12-31/no-contact/K6/05/04.jpg?v=3a480e32",
-        "media/2026-12-31/no-contact/K6/05/05.jpg?v=552be69e",
-        "media/2026-12-31/no-contact/K6/05/06.jpg?v=8855895b"
+        "media/2026-12-31/no-contact/K6/05/01.jpg?v=44c6149f",
+        "media/2026-12-31/no-contact/K6/05/02.jpg?v=13749358",
+        "media/2026-12-31/no-contact/K6/05/03.jpg?v=4d2195b8",
+        "media/2026-12-31/no-contact/K6/05/04.jpg?v=0f59af26",
+        "media/2026-12-31/no-contact/K6/05/05.jpg?v=e8edeaed",
+        "media/2026-12-31/no-contact/K6/05/06.jpg?v=f94d73a7"
       ],
       "video": "",
       "videos": [],
@@ -5312,6 +5500,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · K6 “5 hours no contact” (6 slide)\nRef: krissy.single.era 750K · Sound: original sound · jae https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -5333,10 +5522,10 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7549521904802712342",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-31/no-contact/K7/09/01.jpg?v=50536cdc",
-        "media/2026-12-31/no-contact/K7/09/02.jpg?v=9a5d3bb5",
-        "media/2026-12-31/no-contact/K7/09/03.jpg?v=405ea7cd",
-        "media/2026-12-31/no-contact/K7/09/04.jpg?v=eefca9b3"
+        "media/2026-12-31/no-contact/K7/09/01.jpg?v=29c18427",
+        "media/2026-12-31/no-contact/K7/09/02.jpg?v=4b511ac4",
+        "media/2026-12-31/no-contact/K7/09/03.jpg?v=53ef6e7e",
+        "media/2026-12-31/no-contact/K7/09/04.jpg?v=dfc097f3"
       ],
       "video": "",
       "videos": [],
@@ -5347,6 +5536,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -5378,6 +5568,7 @@
         "should i reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · K8 “Girls, can we normalize that sending a text like this after 8 months...” (2 slide)\nRef: Bette 36,9K · Sound: sound gốc của post ref https://www.tiktok.com/@bettezqmzb7/photo/7683338415806352671\nCaption: never @Better off app #nocontact #comeback #relationship",
       "missing": []
@@ -5409,6 +5600,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · L2 “blocked him on everything. 6 months of no contact...” (2 slide)\nRef: Natalie 22,5K · Sound: sonido original · El Migue https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -5430,9 +5622,9 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7679931018547071774",
       "is_aigc": true,
       "slides": [
-        "media/2026-12-31/no-contact/L/08/01.jpg?v=36f7fdcc",
-        "media/2026-12-31/no-contact/L/08/02.jpg?v=ca8042a4",
-        "media/2026-12-31/no-contact/L/08/03.jpg?v=a643cc21"
+        "media/2026-12-31/no-contact/L/08/01.jpg?v=19937b77",
+        "media/2026-12-31/no-contact/L/08/02.jpg?v=4d2b5dbf",
+        "media/2026-12-31/no-contact/L/08/03.jpg?v=41d76e34"
       ],
       "video": "",
       "videos": [],
@@ -5442,6 +5634,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · L “blocked him on everything. a year of no contact...” (3 slide)\nRef: Natalie 16,7K · Sound: original sound · dumbeblonde12.0 https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -5474,6 +5667,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5506,6 +5700,7 @@
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T5 31/12 · VB8 video “serious question: how long does it take your nervous system to heal after you go no contact...”\nRef: siennasclosure 5,6K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure\nCaption: counting every day on @Better off app #nocontact #healing\n0–10 | serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5533,12 +5728,93 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
         "title",
         "caption"
       ]
+    },
+    {
+      "key": "2027-01-01__letter-loop__slide__01-maya",
+      "date": "2027-01-01",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "01-maya",
+      "variant": "",
+      "accounts": [
+        "Maya"
+      ],
+      "title": "pov: everyone’s posting their 2026 recap and your friends are all in different cities",
+      "caption": "so we made our own recap\n#2026recap #colorhunt #friendgroup #longdistancefriendship #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC buồn",
+        "letter": "Màn Color hunt",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC buồn",
+            "text": "pov: everyone’s posting their 2026 recap and your friends are all in different cities\n\ni just want to see their normal days"
+          },
+          {
+            "image": "Demo Màn Color hunt",
+            "text": "so we made our own recap, one color a week"
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "T6 1/1 · Color hunt · Slide 2 screen · Maya · V88\n\nHook: pov: everyone’s posting their 2026 recap and your friends are all in different cities\nDemo: Màn Color hunt\nCaption: so we made our own recap\n#2026recap #colorhunt #friendgroup #longdistancefriendship #fyp\nSound: plan không ghi\nMàn 1 · UGC buồn · text: pov: everyone’s posting their 2026 recap and your friends are all in different cities\n\ni just want to see their normal days\nMàn 2 · Demo Màn Color hunt · text: so we made our own recap, one color a week",
+      "missing": []
+    },
+    {
+      "key": "2027-01-01__letter-loop__slide__02-chloe",
+      "date": "2027-01-01",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "02-chloe",
+      "variant": "",
+      "accounts": [
+        "Chloe"
+      ],
+      "title": "day 1 of 2027 and i still barely know what my friends’ days look like",
+      "caption": "ep. 1 of the year, who’s in?\n#colorhunt #colorhunting #newyear #friendgroup #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC suy tư",
+        "letter": "Màn lật bài (CW2)",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC suy tư",
+            "text": "day 1 of 2027 and i still barely know what my friends’ days look like\n\ni want more than “how are you” texts"
+          },
+          {
+            "image": "Demo Màn lật bài (CW2)",
+            "text": "so this year we each get a color every week"
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "T6 1/1 · Color hunt · Slide 2 screen · Chloe · V103\n\nHook: day 1 of 2027 and i still barely know what my friends’ days look like\nDemo: Màn lật bài (CW2)\nCaption: ep. 1 of the year, who’s in?\n#colorhunt #colorhunting #newyear #friendgroup #fyp\nSound: plan không ghi\nMàn 1 · UGC suy tư · text: day 1 of 2027 and i still barely know what my friends’ days look like\n\ni want more than “how are you” texts\nMàn 2 · Demo Màn lật bài (CW2) · text: so this year we each get a color every week",
+      "missing": []
     },
     {
       "key": "2027-01-01__letter-loop__slide__03-sophie",
@@ -5564,6 +5840,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · Color hunt · Slide 2 screen · Sophie · N2\n\nHook: my cutie best friend that lives 10000 miles away\nDemo: Màn Color hunt\nCaption: she’s worth every mile\n#longdistancebestfriend #colorhunt #bestfriend #bsf #fyp\nSound: plan không ghi\nMàn 1 · UGC cười buồn · text: my cutie best friend that lives 10000 miles away\n\ni wish i could see her normal days\nMàn 2 · Demo Màn Color hunt · text: now i see her whole week, every week",
       "missing": []
@@ -5592,6 +5869,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · Color hunt · Slide 2 screen · Diane · V48\n\nHook: Your sign to start the year closer to your old friends.\nDemo: Màn lật bài (CW4)\nCaption: Starting the year with my daughter’s favorite tradition.\n#colorhunt #newyear #friendsover50 #collegefriends #fyp\nSound: plan không ghi\nMàn 1 · UGC ấm áp · text: Your sign to start the year closer to your old friends.\n\nI missed hearing about their everyday lives.\nMàn 2 · Demo Màn lật bài (CW4) · text: My daughter showed me this: one color each, every week.",
       "missing": []
@@ -5631,6 +5909,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · K1 “just so you know, they always comeback” (6 slide)\nRef: Natalie 227,6K · Sound: original sound · ❀ https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -5652,10 +5931,10 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7549521904802712342",
       "is_aigc": true,
       "slides": [
-        "media/2027-01-01/no-contact/K7/03/01.jpg?v=48d6981b",
-        "media/2027-01-01/no-contact/K7/03/02.jpg?v=e2a425de",
-        "media/2027-01-01/no-contact/K7/03/03.jpg?v=226de632",
-        "media/2027-01-01/no-contact/K7/03/04.jpg?v=821d07d2"
+        "media/2027-01-01/no-contact/K7/03/01.jpg?v=fa8d3ec6",
+        "media/2027-01-01/no-contact/K7/03/02.jpg?v=18a34aa0",
+        "media/2027-01-01/no-contact/K7/03/03.jpg?v=7cda3967",
+        "media/2027-01-01/no-contact/K7/03/04.jpg?v=223f4f4c"
       ],
       "video": "",
       "videos": [],
@@ -5666,6 +5945,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -5687,8 +5967,8 @@
       "music_url": "https://www.tiktok.com/music/to-that-one-person-7067009326149372719",
       "is_aigc": true,
       "slides": [
-        "media/2027-01-01/no-contact/K8/02/01.jpg?v=e659db5f",
-        "media/2027-01-01/no-contact/K8/02/02.jpg?v=5cd13e53"
+        "media/2027-01-01/no-contact/K8/02/01.jpg?v=3f2b238d",
+        "media/2027-01-01/no-contact/K8/02/02.jpg?v=dafe0b24"
       ],
       "video": "",
       "videos": [],
@@ -5697,6 +5977,7 @@
         "should i reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · K8 “Girls, can we normalize that sending a text like this after 7 months...” (2 slide)\nRef: Bette 36,9K · Sound: sound gốc của post ref https://www.tiktok.com/@bettezqmzb7/photo/7683338415806352671\nCaption: never @Better off app #nocontact #comeback #relationship",
       "missing": []
@@ -5729,6 +6010,7 @@
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB10 video “breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together”\nRef: niaa.healing 9,7K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing\nCaption: rebuilding my routine with @Better off app #breakup #nocontact\n0–10 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5761,6 +6043,7 @@
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB2 video “guys be so honest. if a guy misses you during no contact, does he reach out?”\nRef: siennasclosure 138,8K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10 | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5793,6 +6076,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5825,6 +6109,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5857,6 +6142,7 @@
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB7 video “it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore”\nRef: nias.healing 7,8K · Sound: sound gốc của post ref https://www.tiktok.com/@nias.healing\nCaption: so now i update @Better off app instead #nocontact #breakup\n0–10 | it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5889,6 +6175,7 @@
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T6 1/1 · VB8 video “serious question: how long does it take your nervous system to heal after you go no contact...”\nRef: siennasclosure 5,6K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure\nCaption: counting every day on @Better off app #nocontact #healing\n0–10 | serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -5916,6 +6203,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -5946,6 +6234,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -5983,11 +6272,15 @@
           "text": "i need this"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "CW1",
+        "open_text": "i need this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T7 2/1 · Color hunt · Video · Maya · N3\n\nHook: She lives 1000 miles away but everyone in my life knows who she is\nDemo: CW1\nCaption: comment “color” if yours lives far away too\n#longdistancebestfriend #colorhunt #bestfriend #bsf #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: i need this\nFile demo: shared/winletter/content-w53/demo/A1-0102-CW1-colorhunt.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-02__letter-loop__video__02-chloe",
@@ -6019,11 +6312,15 @@
           "text": "love"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "CW3",
+        "open_text": "love",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T7 2/1 · Color hunt · Video · Chloe · N9\n\nHook: Texting my long distance bestie for advice because she’s the only one who truly gets me\nDemo: CW3\nCaption: no one else gets it like she does\n#longdistancebestfriend #bestfriend #bsf #relatable #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: love\nFile demo: shared/winletter/content-w53/demo/A2-0102-CW3-colorhunt.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-02__letter-loop__video__03-sophie",
@@ -6055,11 +6352,15 @@
           "text": "what fixed it for us"
         }
       ],
+      "film": {
+        "emotion": "Lo lắng",
+        "letter": "CW4",
+        "open_text": "what fixed it for us",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T7 2/1 · Color hunt · Video · Sophie · V124\n\nHook: signs your friend group is slowly drifting apart (answers in caption)\nDemo: CW4\nCaption: 1. quiet group chat 2. news from someone’s story 3. “we should catch up” and nobody does. we started a color hunt\n#friendgroup #friendsaftercollege #colorhunt #longdistancefriendship #fyp\nSound: plan không ghi\nCảm xúc UGC: Lo lắng\nText khi mở app: what fixed it for us\nFile demo: shared/winletter/content-w53/demo/A3-0102-CW4-colorhunt.mp4",
-      "missing": [
-        "Clip UGC (Mint): Lo lắng"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-02__letter-loop__video__04-diane",
@@ -6091,11 +6392,15 @@
           "text": "I love this"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "CW4",
+        "open_text": "I love this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "T7 2/1 · Color hunt · Video · Diane · A4\n\nHook: My daughter’s friends live all over the country, and they still do this every week.\nDemo: CW4\nCaption: I love watching her friendships grow.\n#momanddaughter #colorhunt #friendsover50 #lifelongfriends #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: I love this\nFile demo: shared/winletter/content-w53/demo/A4-0102-CW4-colorhunt.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-02__no-contact__K1__09",
@@ -6132,6 +6437,7 @@
         "they always comeback ❤️‍🩹"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · K1 “just so you know, they always comeback” (6 slide)\nRef: Natalie 227,6K · Sound: original sound · ❀ https://www.tiktok.com/@natalie.wilson5182/photo/7710426492446018829\nCaption: things’ll be fine @Better off app #comeback #relationship #love #nocontact",
       "missing": []
@@ -6171,6 +6477,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · K3 “day 1 of no contact finishing this when he texts me” (6 slide)\nRef: Natalie 91,6K · Sound: Deep · Peter Sandberg https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -6210,6 +6517,7 @@
         "don’t let them ruin your peace"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · K4 “3 hours no contact” (6 slide)\nRef: krissy.single.era 3,8M · Sound: original sound · dqisy15 https://www.tiktok.com/@krissy.single.era/photo/7695069685590560030\nCaption: don’t let them ruin your peace @Better off app #nocontact #healingjourney #breakup",
       "missing": []
@@ -6231,10 +6539,10 @@
       "music_url": "https://www.tiktok.com/music/original-sound-7549521904802712342",
       "is_aigc": true,
       "slides": [
-        "media/2027-01-02/no-contact/K7/06/01.jpg?v=7843dc37",
-        "media/2027-01-02/no-contact/K7/06/02.jpg?v=a0428a14",
-        "media/2027-01-02/no-contact/K7/06/03.jpg?v=b51fe7ad",
-        "media/2027-01-02/no-contact/K7/06/04.jpg?v=ff5e52e9"
+        "media/2027-01-02/no-contact/K7/06/01.jpg?v=438eb577",
+        "media/2027-01-02/no-contact/K7/06/02.jpg?v=9e191386",
+        "media/2027-01-02/no-contact/K7/06/03.jpg?v=409bec08",
+        "media/2027-01-02/no-contact/K7/06/04.jpg?v=6d5de418"
       ],
       "video": "",
       "videos": [],
@@ -6245,6 +6553,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -6266,8 +6575,8 @@
       "music_url": "https://www.tiktok.com/music/to-that-one-person-7067009326149372719",
       "is_aigc": true,
       "slides": [
-        "media/2027-01-02/no-contact/K8/05/01.jpg?v=6eb87497",
-        "media/2027-01-02/no-contact/K8/05/02.jpg?v=c6f64368"
+        "media/2027-01-02/no-contact/K8/05/01.jpg?v=aad38c55",
+        "media/2027-01-02/no-contact/K8/05/02.jpg?v=affc5726"
       ],
       "video": "",
       "videos": [],
@@ -6276,6 +6585,7 @@
         "should i reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · K8 “Girls, can we normalize that sending a text like this after 6 months...” (2 slide)\nRef: Bette 36,9K · Sound: sound gốc của post ref https://www.tiktok.com/@bettezqmzb7/photo/7683338415806352671\nCaption: never @Better off app #nocontact #comeback #relationship",
       "missing": []
@@ -6307,6 +6617,7 @@
         "is it..a new start?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · L2 “blocked him on everything. 6 months of no contact...” (2 slide)\nRef: Natalie 22,5K · Sound: sonido original · El Migue https://www.tiktok.com/@natalie.wilson5182/photo/7713418187118742815\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -6340,6 +6651,7 @@
         "say goodbye to my streak.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · L “blocked him on everything. a year of no contact...” (3 slide)\nRef: Natalie 16,7K · Sound: original sound · dumbeblonde12.0 https://www.tiktok.com/@natalie.wilson5182/photo/7703023113356807455\nCaption: or stay with @Better off app? #nocontact #comeback",
       "missing": []
@@ -6372,6 +6684,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6404,6 +6717,7 @@
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "T7 2/1 · VB7 video “it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore”\nRef: nias.healing 7,8K · Sound: sound gốc của post ref https://www.tiktok.com/@nias.healing\nCaption: so now i update @Better off app instead #nocontact #breakup\n0–10 | it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6431,12 +6745,93 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
         "title",
         "caption"
       ]
+    },
+    {
+      "key": "2027-01-03__letter-loop__slide__01-maya",
+      "date": "2027-01-03",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "01-maya",
+      "variant": "CN sáng",
+      "accounts": [
+        "Maya"
+      ],
+      "title": "everyone thinks distance kills friendships. it’s actually missing the small stuff",
+      "caption": "the small stuff is everything\n#longdistancefriendship #bestfriend #friendgroup #sundayletter #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC suy tư",
+        "letter": "Màn Letter",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC suy tư",
+            "text": "everyone thinks distance kills friendships. it’s actually missing the small stuff\n\ni just want to know her normal days again"
+          },
+          {
+            "image": "Demo Màn Letter",
+            "text": "so now we all write every sunday, and it comes back as one letter"
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "CN 3/1 sáng · Letter · Slide 2 screen · Maya · V90\n\nHook: everyone thinks distance kills friendships. it’s actually missing the small stuff\nDemo: Màn Letter\nCaption: the small stuff is everything\n#longdistancefriendship #bestfriend #friendgroup #sundayletter #fyp\nSound: plan không ghi\nMàn 1 · UGC suy tư · text: everyone thinks distance kills friendships. it’s actually missing the small stuff\n\ni just want to know her normal days again\nMàn 2 · Demo Màn Letter · text: so now we all write every sunday, and it comes back as one letter",
+      "missing": []
+    },
+    {
+      "key": "2027-01-03__letter-loop__slide__02-chloe",
+      "date": "2027-01-03",
+      "app": "letter-loop",
+      "app_name": "Letter loop",
+      "format": "slide",
+      "number": "02-chloe",
+      "variant": "CN sáng",
+      "accounts": [
+        "Chloe"
+      ],
+      "title": "this helped so much with missing our sunday debriefs",
+      "caption": "comment “letter” if you want to know how\n#friendsaftercollege #friendgroup #sundayletter #postgrad #fyp",
+      "music": "",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [],
+      "video": "",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": {
+        "emotion": "UGC nhớ",
+        "letter": "Màn mở thư (Issue 4)",
+        "open_text": "",
+        "slides": [
+          {
+            "image": "UGC nhớ",
+            "text": "this helped so much with missing our sunday debriefs\n\ni miss hearing everyone’s week out loud"
+          },
+          {
+            "image": "Demo Màn mở thư (Issue 4)",
+            "text": "now sunday comes with a letter from all of us"
+          }
+        ]
+      },
+      "waiting_clip": false,
+      "plan_req": "CN 3/1 sáng · Letter · Slide 2 screen · Chloe · V5\n\nHook: this helped so much with missing our sunday debriefs\nDemo: Màn mở thư (Issue 4)\nCaption: comment “letter” if you want to know how\n#friendsaftercollege #friendgroup #sundayletter #postgrad #fyp\nSound: plan không ghi\nMàn 1 · UGC nhớ · text: this helped so much with missing our sunday debriefs\n\ni miss hearing everyone’s week out loud\nMàn 2 · Demo Màn mở thư (Issue 4) · text: now sunday comes with a letter from all of us",
+      "missing": []
     },
     {
       "key": "2027-01-03__letter-loop__slide__03-sophie",
@@ -6462,6 +6857,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 sáng · Letter · Slide 2 screen · Sophie · V67\n\nHook: nobody tells you how hard it is to keep up with your friends after college\nDemo: Màn Letter\nCaption: comment “miss” if you felt this one\n#friendsaftercollege #postgrad #friendgroup #longdistancefriendship #fyp\nSound: plan không ghi\nMàn 1 · UGC buồn · text: nobody tells you how hard it is to keep up with your friends after college\n\ni just want to know what’s going on in their lives\nMàn 2 · Demo Màn Letter · text: so we write to each other every sunday",
       "missing": []
@@ -6490,6 +6886,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 sáng · Letter · Slide 2 screen · Diane · V60\n\nHook: “How do you keep in touch after thirty years?”\nDemo: Màn issue (M2)\nCaption: Ask me how we started.\n#collegefriends #lifelongfriends #friendsover50 #oldfriends #fyp\nSound: plan không ghi\nMàn 1 · UGC tự hào · text: “How do you keep in touch after thirty years?”\n\nHonestly, it used to be only Christmas cards.\nMàn 2 · Demo Màn issue (M2) · text: Now it is one letter, every Sunday.",
       "missing": []
@@ -6520,11 +6917,15 @@
           "text": "me whenever i get the chance to talk about my long distance bestfriend"
         }
       ],
+      "film": {
+        "emotion": "Vui, ngại",
+        "letter": "Issue 8",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "CN 3/1 tối · Letter · Video · Maya · N8\n\nHook: me whenever i get the chance to talk about my long distance bestfriend\nDemo: Issue 8\nCaption: i will talk about her for hours, don’t test me\n#longdistancebestfriend #bestfriend #bsf #relatable #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui, ngại\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A1-0103-Issue8-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui, ngại"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-03__letter-loop__video__02-chloe",
@@ -6552,11 +6953,15 @@
           "text": "It’s been over a year since we graduated & we all live in different places but we still never miss chapter on Sunday"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "Issue 10",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "CN 3/1 tối · Letter · Video · Chloe · A17\n\nHook: It’s been over a year since we graduated & we all live in different places but we still never miss chapter on Sunday\nDemo: Issue 10\nCaption: some traditions don’t end at graduation\n#postgrad #friendsaftercollege #friendgroup #sundayletter #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A2-0103-Issue10-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-03__letter-loop__video__03-sophie",
@@ -6584,11 +6989,15 @@
           "text": "I yearn for my long distance best friend like a person yearning for their lover after they’ve gone off to war"
         }
       ],
+      "film": {
+        "emotion": "Buồn",
+        "letter": "Issue 7",
+        "open_text": "",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "CN 3/1 tối · Letter · Video · Sophie · N13\n\nHook: I yearn for my long distance best friend like a person yearning for their lover after they’ve gone off to war\nDemo: Issue 7\nCaption: dramatic? yes. accurate? also yes.\n#longdistancebestfriend #imissmybestfriend #bsf #relatable #fyp\nSound: plan không ghi\nCảm xúc UGC: Buồn\nText khi mở app: (để trống)\nFile demo: shared/winletter/content-w53/demo/A3-0103-Issue7-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Buồn"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-03__letter-loop__video__04-diane",
@@ -6620,11 +7029,15 @@
           "text": "I love this"
         }
       ],
+      "film": {
+        "emotion": "Vui",
+        "letter": "M6",
+        "open_text": "I love this",
+        "slides": []
+      },
       "waiting_clip": true,
       "plan_req": "CN 3/1 tối · Letter · Video · Diane · V88\n\nHook: POV: Everyone is making New Year’s resolutions, and mine is to write to my college friends every week.\nDemo: M6\nCaption: The only resolution I plan to keep.\n#newyearsresolution #collegefriends #friendsover50 #lifelongfriends #fyp\nSound: plan không ghi\nCảm xúc UGC: Vui\nText khi mở app: I love this\nFile demo: shared/winletter/content-w53/demo/A4-0103-M6-letter.mp4",
-      "missing": [
-        "Clip UGC (Mint): Vui"
-      ]
+      "missing": []
     },
     {
       "key": "2027-01-03__no-contact__K3__03",
@@ -6661,6 +7074,7 @@
         "then this happens.."
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · K3 “day 1 of no contact finishing this when he texts me” (6 slide)\nRef: Natalie 91,6K · Sound: Deep · Peter Sandberg https://www.tiktok.com/@natalie.wilson5182/photo/7713767800178789645\nCaption: just so you know 🍀 @Better off app #nocontact #comeback #love #relationship",
       "missing": []
@@ -6700,6 +7114,7 @@
         "girl to girl, would you reply?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · K6 “5 hours no contact” (6 slide)\nRef: krissy.single.era 750K · Sound: original sound · jae https://www.tiktok.com/@krissy.single.era/photo/7716894349975407903\nCaption: girl to girl, would you reply? @Better off app #nocontact #comeback #healingjourney",
       "missing": []
@@ -6735,6 +7150,7 @@
         "should i listen to her?"
       ],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · K7 “He broke no contact after 1 YEAR so I asked my mom for advice” (4 slide)\nRef: Natalie 872,7K · Sound: sound gốc của post ref https://www.tiktok.com/@natalie.wilson5182/photo/7624339798081178893\nCaption: stay with @Better off app?? #relationship #breakup #love #healing",
       "missing": []
@@ -6767,6 +7183,7 @@
           "text": "breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB10 video “breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together”\nRef: niaa.healing 9,7K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing\nCaption: rebuilding my routine with @Better off app #breakup #nocontact\n0–10 | breakups are so weird like overnight you just lose your best friend, routine, safety, consistency, and a future planned together | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6799,6 +7216,7 @@
           "text": "guys be so honest. if a guy misses you during no contact, does he reach out?"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB2 video “guys be so honest. if a guy misses you during no contact, does he reach out?”\nRef: siennasclosure 138,8K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7718173033696939277\nCaption: i’ve been using @Better off app to not reach out #nocontact #fyp\n0–10 | guys be so honest. if a guy misses you during no contact, does he reach out? | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6831,6 +7249,7 @@
           "text": "trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB4 video “trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there”\nRef: niaa.healing 83,2K · Sound: sound gốc của post ref https://www.tiktok.com/@niaa.healing/video/7718273027540028686\nCaption: ugh.. almost thereeee 🥺 tracking with @Better off app #nocontact #nocontactrule\n0–10 | trying not to cry during no contact because i remembered there’s a 4 week rule and im almost there | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6863,6 +7282,7 @@
           "text": "and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting."
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB6 video “and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting.”\nRef: siennasclosure 20,7K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure/video/7713389293493947679\nCaption: using @Better off app to mend #breakup #nocontact\n0–10 | and for my final act of love, I’ll wait for you cause i truly want it to be you. i just hope you don’t forget im waiting. | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6895,6 +7315,7 @@
           "text": "it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB7 video “it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore”\nRef: nias.healing 7,8K · Sound: sound gốc của post ref https://www.tiktok.com/@nias.healing\nCaption: so now i update @Better off app instead #nocontact #breakup\n0–10 | it’s weird realizing the person you used to update on everything now doesn’t even know what’s going on in your life anymore | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6927,6 +7348,7 @@
           "text": "serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years"
         }
       ],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "CN 3/1 · VB8 video “serious question: how long does it take your nervous system to heal after you go no contact...”\nRef: siennasclosure 5,6K · Sound: sound gốc của post ref https://www.tiktok.com/@siennasclosure\nCaption: counting every day on @Better off app #nocontact #healing\n0–10 | serious question: how long does it take your nervous system to heal after you go no contact with the person you talked to everyday for the past 3 years | Clip selfie đang lái xe hoặc đang nằm (Mint lấy theo ref), không voice, không cảnh app",
       "missing": []
@@ -6954,6 +7376,7 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
       "plan_req": "",
       "missing": [
@@ -7186,5 +7609,5 @@
       ]
     }
   ],
-  "generated": "2026-12-28T18:59:50"
+  "generated": "2026-12-28T19:06:40"
 }

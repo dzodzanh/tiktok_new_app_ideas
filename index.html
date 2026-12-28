@@ -78,6 +78,9 @@
   .clip-wait { width: min(240px, 70%); aspect-ratio: 9 / 16; max-width: 100%; border-radius: 10px; border: 1.5px dashed var(--wait); background: var(--wait-bg); color: var(--wait); display: grid; place-content: center; gap: 6px; padding: 16px; text-align: center; }
   .clip-wait b { font: 600 1rem var(--display); }
   .clip-wait span { font-size: .78rem; }
+  .clip-wait.film { gap: 18px; }
+  .clip-wait.film span { display: grid; gap: 2px; font-size: .82rem; }
+  .film-note { color: var(--muted); font-size: .78rem; }
   .part { flex: 1 1 140px; min-width: 0; max-width: 240px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; align-content: start; }
   .part .vid { width: 100%; }
   .part-label { font: 500 .78rem var(--mono); color: var(--muted, inherit); white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
@@ -412,7 +415,18 @@ function postCard(p) {
   head.append(acct, meta);
 
   const strip = document.createElement("div"); strip.className = "strip";
-  if (p.waiting_clip) {
+  if (p.film) {
+    const ph = document.createElement("div"); ph.className = "clip-wait film";
+    const row = (label, value) => {
+      if (!value) return;
+      const r = document.createElement("span"); const b = document.createElement("b");
+      b.textContent = value; r.append(label, b); ph.appendChild(r);
+    };
+    row("Cảm xúc", p.film.emotion);
+    row(p.film.slides.length ? "Màn trong app" : "Letter trong app", p.film.letter);
+    row("Chữ khi mở app", p.film.open_text);
+    strip.appendChild(ph);
+  } else if (p.waiting_clip) {
     const ph = document.createElement("div"); ph.className = "clip-wait";
     const t1 = document.createElement("b"); t1.textContent = "Chờ clip Mint";
     const t2 = document.createElement("span"); t2.textContent = "Clip chưa có. Chữ, caption, nhạc đã sẵn bên dưới; clip về sẽ được thêm vào đây.";
@@ -446,7 +460,7 @@ function postCard(p) {
   (p.missing || []).forEach(m => { const s = document.createElement("span"); s.className = "rem rem-missing"; s.textContent = "Thiếu: " + m; reminders.appendChild(s); });
 
   const actions = document.createElement("div"); actions.className = "actions";
-  if (p.waiting_clip) {
+  if (p.waiting_clip || p.film) {
     const parts1 = [head, strip];
     const st1 = slideTexts(p);
     if (st1) parts1.push(st1);
@@ -493,13 +507,14 @@ function postCard(p) {
 
 // Text the poster adds in TikTok: one row per slide (thumbnail + text + Copy), or per time range for a video.
 function slideTexts(p) {
-  const isVid = !!(p.waiting_clip || p.video || (p.videos && p.videos.length));  // separate clips (UGC + app demo) are a video post too
-  const rows = isVid ? (p.video_text || []).map(v => ({ tag: v.t, text: v.text }))
+  const isVid = !!(p.film || p.waiting_clip || p.video || (p.videos && p.videos.length));  // separate clips (UGC + app demo) are a video post too
+  const rows = p.film && p.film.slides.length ? p.film.slides.map((s, k) => ({ tag: `Màn ${k + 1}`, text: s.text, note: s.image }))
+             : isVid ? (p.video_text || []).map(v => ({ tag: v.t, text: v.text }))
                        : (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text }));
   if (!rows.length) return null;
   const wrap = document.createElement("div"); wrap.className = "stext";
   const l = document.createElement("span"); l.className = "label";
-  l.textContent = isVid ? "Chữ chèn vào video" : "Chữ chèn lên từng ảnh";
+  l.textContent = p.film && p.film.slides.length ? "Chữ từng màn" : isVid ? "Chữ chèn vào video" : "Chữ chèn lên từng ảnh";
   const list = document.createElement("ol"); list.className = "stext-list";
   rows.forEach((r, k) => {
     const li = document.createElement("li"); li.className = "stext-row";
@@ -512,6 +527,7 @@ function slideTexts(p) {
     }
     const tx = document.createElement("div"); tx.className = "tx" + (r.text ? "" : " empty");
     tx.textContent = r.text ? (r.img ? `${r.tag}. ` : "") + r.text : `${r.img ? r.tag + ". " : ""}không chèn chữ`;
+    if (r.note) { const n = document.createElement("small"); n.className = "film-note"; n.textContent = r.note; tx.append(document.createElement("br"), n); }
     li.appendChild(tx);
     if (r.text) {
       const b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy";
