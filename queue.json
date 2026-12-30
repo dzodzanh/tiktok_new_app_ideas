@@ -4520,8 +4520,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "i called my ex just to hear his voicemail.",
+      "caption": "day 1 again. but not from zero. @Better off app #nocontact #breakup #healing #animation #movingon",
+      "pinned": "what day are you on? (day 1 counts)",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -4534,11 +4535,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: please don't pick up. please don't pick up.\nLưu ý: Nếu thắng, làm biến thể với một vật khác thay cho voicemail, ví dụ danh sách nhạc chung.",
+      "missing": []
     },
     {
       "key": "2026-12-28__no-contact__text-story__01-his-location",
@@ -4551,8 +4549,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "if you still check his location at night, keep watching",
+      "caption": "he never turned off his location 😭 @Better off app #textstory #textingstory #breakup #nocontact",
+      "pinned": "would you have gone in?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -4565,11 +4564,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2026-12-29__letter-loop__video__01-maya",
@@ -5072,8 +5068,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "3 days before the breakup (everything was perfect 🥹)",
+      "caption": "he said it was a typo @Better off app #textstory #textingstory #breakup #nocontact",
+      "pinned": "be honest, how many times did you reread yours",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -5086,11 +5083,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2026-12-30__letter-loop__slide__01-maya",
@@ -5649,8 +5643,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "i've been in this bathroom for eleven minutes.",
+      "caption": "he was five minutes late. @Better off app #nocontact #breakup #newyearseve #animation #storytime",
+      "pinned": "who's calling you at 11:59 this year?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -5663,11 +5658,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: he had one tradition. 11:59.\nLưu ý: Đăng ngày 30 hoặc 31/12.",
+      "missing": []
     },
     {
       "key": "2026-12-30__no-contact__text-story__03-83-days",
@@ -5680,8 +5672,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "he came back on day 83. on day 12 it would’ve worked",
+      "caption": "they ALWAYS come back 😏 @Better off app #textstory #textingstory #theyalwayscomeback #nocontact",
+      "pinned": "“i was there for you in my own way” 🙃",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -5694,11 +5687,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2026-12-31__letter-loop__video__01-maya",
@@ -6205,8 +6195,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "day 58, 12:04am, his name on my lock screen",
+      "caption": "happy new year to me i guess 😭 @Better off app #textstory #newyear #breakup #nocontact",
+      "pinned": "who texted you at midnight? be honest",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -6219,11 +6210,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2027-01-01__letter-loop__slide__01-maya",
@@ -6740,8 +6728,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "he still waits by the door at 6:12.",
+      "caption": "he was never waiting alone. @Better off app #nocontact #breakup #dogsoftiktok #animation #healing",
+      "pinned": "drop the name of whoever got you through it. pets count.",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -6754,11 +6743,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: i almost used my dog to text my ex.\nLưu ý: Con chó phải vui trở lại ở cuối, không để người xem lo cho nó. Nina chỉ có chó trong video này. Có một TikTok đời thực rất viral về con chó chờ lúc 5:09 PM, nên không dùng lại câu chữ hay mốc giờ của vid đó.",
+      "missing": []
     },
     {
       "key": "2027-01-01__no-contact__text-story__05-before-saturday",
@@ -6771,8 +6757,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "day 76, 2:14am, he finally said sorry",
+      "caption": "why do they always pick 2am @Better off app #textstory #textingstory #breakup #nocontact",
+      "pinned": "would you have answered him?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -6785,11 +6772,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2027-01-02__letter-loop__video__01-maya",
@@ -7300,8 +7284,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "he told her i was the one who wouldn’t let go",
+      "caption": "he texted me every night. i never got one @Better off app #textstory #textingstory #breakup #nocontact",
+      "pinned": "who would you believe, maya or him?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -7314,11 +7299,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2027-01-03__letter-loop__slide__01-maya",
@@ -7991,8 +7973,9 @@
       "accounts": [
         "Nấu ăn"
       ],
-      "title": "",
-      "caption": "",
+      "title": "i blocked him everywhere and still checked his spotify every night",
+      "caption": "she asked me every single night 🙃 @Better off app #textstory #textingstory #bestfriend #nocontact",
+      "pinned": "who hurt her more, him or mia?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8005,11 +7988,8 @@
       "video_text": [],
       "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/GMwtNXx4YpmrUUJvyeMVZy\nBật mục công khai nội dung thương mại (\"Your brand\") và kiểm tra nhãn AI khi đăng.",
+      "missing": []
     },
     {
       "key": "2027-01-04__no-contact__animation__03-wall",
@@ -8022,8 +8002,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "we got dumped on the same night. she lives next door.",
+      "caption": "which side of the wall are you on tonight? @Better off app #nocontact #breakup #movingon #animation #healing",
+      "pinned": "some nights i'm both sides.",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8034,12 +8015,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: i could hear her crying through the wall.\nLưu ý: Không chế giễu Ivy. Cô ấy tử tế trước, và người xem đang stalk phải thấy mình được thương chứ không bị dạy.",
+      "missing": []
     },
     {
       "key": "2027-01-06__no-contact__animation__04-peonies",
@@ -8052,8 +8031,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "he got my favorite flower wrong. that's how i knew.",
+      "caption": "one minute left on day 89. @Better off app #nocontact #storytime #breakup #animation #plottwist",
+      "pinned": "A or B? 👇",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8064,12 +8044,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: he said peonies were my favorite. they're not.\nLưu ý: Nhân vật nam là Evan, không phải Sam, để không lẫn với các video khác.",
+      "missing": []
     },
     {
       "key": "2027-01-08__no-contact__animation__06-happy",
@@ -8082,8 +8060,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "i rehearsed running into my ex for 61 days.",
+      "caption": "61 days of rehearsal for four words. @Better off app #nocontact #breakup #glowup #animation #comeback",
+      "pinned": "what would you say if you saw them today?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8094,12 +8073,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: none of my versions had toilet paper in them.\nLưu ý: Vid hài nhất nhóm. Nên đăng xen giữa hai vid buồn.",
+      "missing": []
     },
     {
       "key": "2027-01-11__no-contact__animation__07-area",
@@ -8112,8 +8089,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "the form asked for my emergency contact.",
+      "caption": "he was not in the area. @Better off app #nocontact #dadsoftiktok #breakup #animation #storytime",
+      "pinned": "who's your emergency contact now?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8124,12 +8102,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: my dad drove 3 hours and lied about it.\nLưu ý: Dự phòng cho tuần 3. Có thể đẩy lên sớm nếu vid nội tâm thắng.",
+      "missing": []
     },
     {
       "key": "2027-01-13__no-contact__animation__08-nightstands",
@@ -8142,8 +8118,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "his nightstand vs her nightstand. 60 days.",
+      "caption": "it was never about the hoodie. @Better off app #nocontact #breakup #animation #movingon #hoodie",
+      "pinned": "what did they 'need back' from you?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8154,12 +8131,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
-      "missing": [
-        "title",
-        "caption"
-      ]
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: he texted on day 60 about a hoodie.\nLưu ý: Rẻ nhất để dựng: một bố cục, chỉ đổi đồ vật.",
+      "missing": []
     },
     {
       "key": "2027-01-15__no-contact__animation__09-thumb",
@@ -8172,8 +8147,9 @@
       "accounts": [
         "Animation"
       ],
-      "title": "",
-      "caption": "",
+      "title": "i deleted his chat. my thumb didn't get the memo.",
+      "caption": "nine days without checking. @Better off app #nocontact #breakup #healing #animation #habits",
+      "pinned": "how many times did you open his chat today?",
       "music": "đã có sẵn trong video, không thêm nhạc",
       "music_url": "",
       "is_aigc": true,
@@ -8184,11 +8160,10 @@
       "videos": [],
       "slide_text": [],
       "video_text": [],
+      "film": null,
       "waiting_clip": false,
-      "plan_req": "",
+      "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: i opened this app 41 times today.\nLưu ý: Cân nhắc trước khi dựng: kết là cô quên mở app. Rất thật, nhưng có thể ngược mục tiêu giữ người dùng.",
       "missing": [
-        "title",
-        "caption",
         "Lee duyệt đoạn kết trước khi đăng"
       ]
     }
@@ -8236,5 +8211,5 @@
       ]
     }
   ],
-  "generated": "2026-12-29T22:51:58"
+  "generated": "2026-12-30T14:06:07"
 }

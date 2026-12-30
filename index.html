@@ -464,7 +464,7 @@ function postCard(p) {
     const parts1 = [head, strip];
     const st1 = slideTexts(p);
     if (st1) parts1.push(st1);
-    parts1.push(field("Title", p.title), field("Caption", p.caption), reminders);
+    parts1.push(field("Title", p.title), field("Caption", p.caption), ...(p.pinned ? [field("Comment ghim", p.pinned)] : []), reminders);
     if (p.plan_req) parts1.push(planReq(p.plan_req));
     card.append(...parts1);
     return card;
@@ -477,7 +477,7 @@ function postCard(p) {
     const parts0 = [head, strip];
     const st0 = slideTexts(p);
     if (st0) parts0.push(st0);
-    parts0.push(field("Title", p.title), field("Caption", p.caption), reminders, actions);
+    parts0.push(field("Title", p.title), field("Caption", p.caption), ...(p.pinned ? [field("Comment ghim", p.pinned)] : []), reminders, actions);
     if (p.plan_req) parts0.push(planReq(p.plan_req));
     card.append(...parts0);
     return card;
@@ -499,7 +499,7 @@ function postCard(p) {
   const parts = [head, strip];
   const st = slideTexts(p);
   if (st) parts.push(st);
-  parts.push(field("Title", p.title), field("Caption", p.caption), reminders, actions);
+  parts.push(field("Title", p.title), field("Caption", p.caption), ...(p.pinned ? [field("Comment ghim", p.pinned)] : []), reminders, actions);
   if (p.plan_req) parts.push(planReq(p.plan_req));
   card.append(...parts);
   return card;
