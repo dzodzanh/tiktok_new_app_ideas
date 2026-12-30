@@ -7992,6 +7992,34 @@
       "missing": []
     },
     {
+      "key": "2027-01-04__no-contact__animation-2__01-loop-43",
+      "date": "2027-01-04",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "01-loop-43",
+      "variant": "Loop 43",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "every time nina texts her ex, the day starts over.",
+      "caption": "follow him, send dani, or go home? top comment decides loop 44. day 1 on @Better off app #nocontact #breakup #ex",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-04/no-contact/animation-2/01-loop-43/01.jpg?v=6fc45ed4"
+      ],
+      "video": "media/2027-01-04/no-contact/animation-2/01-loop-43/video.mp4?v=6c3f2e68",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
+      "missing": []
+    },
+    {
       "key": "2027-01-04__no-contact__animation__03-wall",
       "date": "2027-01-04",
       "app": "no-contact",
@@ -8018,6 +8046,34 @@
       "film": null,
       "waiting_clip": false,
       "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: i could hear her crying through the wall.\nLưu ý: Không chế giễu Ivy. Cô ấy tử tế trước, và người xem đang stalk phải thấy mình được thương chứ không bị dạy.",
+      "missing": []
+    },
+    {
+      "key": "2027-01-05__no-contact__animation-2__02-first-date",
+      "date": "2027-01-05",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "02-first-date",
+      "variant": "First date",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "in thirty days, nina won't remember her ex.",
+      "caption": "delete the first date or keep it? top comment decides. day 9 on @Better off app #nocontact #breakup #healing",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-05/no-contact/animation-2/02-first-date/01.jpg?v=35e3411b"
+      ],
+      "video": "media/2027-01-05/no-contact/animation-2/02-first-date/video.mp4?v=c297f792",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
       "missing": []
     },
     {
@@ -8211,5 +8267,5 @@
       ]
     }
   ],
-  "generated": "2026-12-30T14:21:25"
+  "generated": "2026-12-30T19:36:58"
 }
