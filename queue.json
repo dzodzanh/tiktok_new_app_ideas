@@ -8077,6 +8077,34 @@
       "missing": []
     },
     {
+      "key": "2027-01-06__no-contact__animation-2__03-the-flowers",
+      "date": "2027-01-06",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "03-the-flowers",
+      "variant": "The flowers",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "if nina texts her ex, the day starts over. then she saw him buying flowers.",
+      "caption": "walk in, warn the girl, or go home? top comment decides. still day 1 on @Better off app #nocontact #breakup #ex",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-06/no-contact/animation-2/03-the-flowers/01.jpg?v=381cd266"
+      ],
+      "video": "media/2027-01-06/no-contact/animation-2/03-the-flowers/video.mp4?v=13f58fa2",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
+      "missing": []
+    },
+    {
       "key": "2027-01-06__no-contact__animation__04-peonies",
       "date": "2027-01-06",
       "app": "no-contact",
@@ -8106,6 +8134,62 @@
       "missing": []
     },
     {
+      "key": "2027-01-07__no-contact__animation-2__04-dad-dancing",
+      "date": "2027-01-07",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "04-dad-dancing",
+      "variant": "Her dad dancing",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "to forget her ex, nina could lose her dad's last dance.",
+      "caption": "does her dad get the spot? top comment decides. day 11 on @Better off app #nocontact #breakup #healing",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-07/no-contact/animation-2/04-dad-dancing/01.jpg?v=2c1a8bd9"
+      ],
+      "video": "media/2027-01-07/no-contact/animation-2/04-dad-dancing/video.mp4?v=ab83071f",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
+      "missing": []
+    },
+    {
+      "key": "2027-01-08__no-contact__animation-2__05-11-58-pm",
+      "date": "2027-01-08",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "05-11-58-pm",
+      "variant": "11:58 PM",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "it's 11:58 pm. and her ex just texted.",
+      "caption": "read it out loud, phone in the freezer, or block him? top comment decides. day 1 on @Better off app #nocontact #breakup #ex",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-08/no-contact/animation-2/05-11-58-pm/01.jpg?v=73ecbe37"
+      ],
+      "video": "media/2027-01-08/no-contact/animation-2/05-11-58-pm/video.mp4?v=08d88403",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
+      "missing": []
+    },
+    {
       "key": "2027-01-08__no-contact__animation__06-happy",
       "date": "2027-01-08",
       "app": "no-contact",
@@ -8132,6 +8216,34 @@
       "film": null,
       "waiting_clip": false,
       "plan_req": "Chữ lấy từ doc của Tee: https://claude.ai/artifact/DGbGvToXKFzdxZviXFu4Ew\nHook dự phòng thứ hai: none of my versions had toilet paper in them.\nLưu ý: Vid hài nhất nhóm. Nên đăng xen giữa hai vid buồn.",
+      "missing": []
+    },
+    {
+      "key": "2027-01-09__no-contact__animation-2__06-worst-birthday",
+      "date": "2027-01-09",
+      "app": "no-contact",
+      "app_name": "Better off",
+      "format": "animation-2",
+      "number": "06-worst-birthday",
+      "variant": "The worst birthday",
+      "accounts": [
+        "Animation 2"
+      ],
+      "title": "nina can save one last memory. and it's the worst one.",
+      "caption": "the worst of him, or the best of him? top comment decides. day 13 on @Better off app #nocontact #breakup #healing",
+      "music": "đã có sẵn trong video, không thêm nhạc",
+      "music_url": "",
+      "is_aigc": true,
+      "slides": [
+        "media/2027-01-09/no-contact/animation-2/06-worst-birthday/01.jpg?v=6f26771b"
+      ],
+      "video": "media/2027-01-09/no-contact/animation-2/06-worst-birthday/video.mp4?v=8f83efc4",
+      "videos": [],
+      "slide_text": [],
+      "video_text": [],
+      "film": null,
+      "waiting_clip": false,
+      "plan_req": "Hình từ file motion của Tee, giọng Betty (Mỹ). Kết clip mời người xem bình chọn trong comment.",
       "missing": []
     },
     {
@@ -8267,5 +8379,5 @@
       ]
     }
   ],
-  "generated": "2026-12-30T19:55:49"
+  "generated": "2026-12-31T23:26:53"
 }
